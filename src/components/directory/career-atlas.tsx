@@ -76,7 +76,7 @@ export function CareerAtlas({
             <h1 className="mt-2.5 text-3xl font-extrabold tracking-tight text-brand-navy sm:text-4xl">
               Explore where your apprenticeship & Mentorship can take you.
             </h1>
-            <p className="mt-3 text-sm leading-relaxed text-ink-muted sm:text-[15px]">
+            <p className="mt-3 text-sm leading-relaxed text-ink-muted sm:text-base">
               Compare starting salaries, average pay bands, startup equity
               ranges, and required stacks across{" "}
               <span className="font-semibold text-brand-navy">
@@ -93,7 +93,7 @@ export function CareerAtlas({
           {/* Quick Market Snapshot */}
           <div className="grid grid-cols-3 gap-3 sm:gap-4">
             <div className="rounded-lg border border-line-hairline bg-surface-tint px-4 py-3">
-              <p className="font-mono text-[10px] uppercase tracking-wider text-ink-muted">
+              <p className="font-mono text-xs uppercase tracking-wider text-ink-muted">
                 Roles Mapped
               </p>
               <p className="tabular-nums-strict mt-1 font-mono text-xl font-bold text-brand-navy">
@@ -101,7 +101,7 @@ export function CareerAtlas({
               </p>
             </div>
             <div className="rounded-lg border border-line-hairline bg-surface-tint px-4 py-3">
-              <p className="font-mono text-[10px] uppercase tracking-wider text-ink-muted">
+              <p className="font-mono text-xs uppercase tracking-wider text-ink-muted">
                 Verified Paid
               </p>
               <p className="tabular-nums-strict mt-1 font-mono text-xl font-bold text-brand-navy">
@@ -109,7 +109,7 @@ export function CareerAtlas({
               </p>
             </div>
             <div className="rounded-lg border border-line-hairline bg-surface-tint px-4 py-3">
-              <p className="font-mono text-[10px] uppercase tracking-wider text-ink-muted">
+              <p className="font-mono text-xs uppercase tracking-wider text-ink-muted">
                 Listings
               </p>
               <p className="tabular-nums-strict mt-1 font-mono text-xl font-bold text-brand-orange">
@@ -138,7 +138,7 @@ export function CareerAtlas({
           />
         </div>
 
-        {/* Market Switcher (India INR vs Global USD) */}
+        {/* Market Switcher */}
         <div className="flex flex-wrap items-center gap-3">
           <span className="inline-flex items-center gap-1.5 text-xs font-medium text-ink-muted">
             <GlobeHemisphereWest size={15} weight="duotone" />
@@ -147,8 +147,8 @@ export function CareerAtlas({
           <div className="inline-flex rounded-lg border border-line-hairline bg-surface-tint p-1">
             {(
               [
-                { id: "indiaInr", label: "India · INR" },
-                { id: "globalUsd", label: "Global · USD" },
+                { id: "indiaInr", label: "India market" },
+                { id: "globalUsd", label: "Global market" },
               ] as const
             ).map((opt) => {
               const active = market === opt.id;
@@ -206,12 +206,12 @@ export function CareerAtlas({
           })}
         </div>
 
-        <div className="flex flex-wrap items-center gap-1.5 text-[11px] text-ink-subtle">
+        <div className="flex flex-wrap items-center gap-1.5 text-xs text-ink-subtle">
           <span>Expanding next:</span>
           {COMING_SOON_TRACKS.map((track) => (
             <span
               key={track}
-              className="rounded border border-dashed border-line-strong px-2 py-0.5 font-mono text-[10px] text-ink-muted"
+              className="rounded border border-dashed border-line-strong px-2 py-0.5 font-mono text-xs text-ink-muted"
             >
               {track}
             </span>
@@ -222,11 +222,11 @@ export function CareerAtlas({
       {/* Editorial Ledger Table */}
       <section className="overflow-hidden rounded-xl border border-line-hairline bg-surface-paper">
         {/* Column Headers (Desktop) */}
-        <div className="hidden grid-cols-12 gap-4 border-b border-line-hairline bg-surface-tint px-6 py-3 font-mono text-[11px] font-semibold uppercase tracking-wider text-ink-muted lg:grid">
+        <div className="hidden grid-cols-12 gap-4 border-b border-line-hairline bg-surface-tint px-6 py-3 font-mono text-xs font-semibold uppercase tracking-wider text-ink-muted lg:grid">
           <div className="col-span-4">Career Track &amp; Skills</div>
           <div className="col-span-5 flex items-center justify-between gap-2">
-            <span>Annual Pay ({market === "indiaInr" ? "INR" : "USD"})</span>
-            <span className="inline-flex items-center gap-2.5 font-sans text-[10px] font-normal normal-case tracking-normal text-ink-subtle">
+            <span>Annual Pay (USD)</span>
+            <span className="inline-flex items-center gap-2.5 font-sans text-xs font-normal normal-case tracking-normal text-ink-subtle">
               <span className="inline-flex items-center gap-1">
                 <span className="h-2 w-2 rounded-full bg-brand-orange" />
                 Typical avg
@@ -275,7 +275,7 @@ export function CareerAtlas({
                 >
                   {/* Column 1: Role + Skills */}
                   <div className="lg:col-span-4">
-                    <p className="font-mono text-[10px] font-semibold uppercase tracking-wider text-brand-clay">
+                    <p className="font-mono text-xs font-semibold uppercase tracking-wider text-brand-clay">
                       {role.jobFamily}
                     </p>
                     <h2 className="mt-0.5 text-base font-bold text-brand-navy transition-colors group-hover:text-brand-orange">
@@ -285,7 +285,7 @@ export function CareerAtlas({
                       {displaySkills.map((skill) => (
                         <span
                           key={skill}
-                          className="rounded border border-line-hairline bg-surface-paper px-2 py-0.5 text-[11px] text-ink-muted"
+                          className="rounded border border-line-hairline bg-surface-paper px-2 py-0.5 text-xs text-ink-muted"
                         >
                           {skill.replace(/\.$/, "")}
                         </span>
@@ -309,7 +309,7 @@ export function CareerAtlas({
                         weight="duotone"
                         className="text-brand-cerulean"
                       />
-                      <span className="tabular-nums-strict font-mono text-[11px]">
+                      <span className="tabular-nums-strict font-mono text-xs">
                         {role.equitySummary.disclosedCount > 0
                           ? formatEquityRange(
                               role.equitySummary.minPercent,
@@ -319,7 +319,7 @@ export function CareerAtlas({
                       </span>
                     </div>
 
-                    <div className="flex items-center gap-1.5 font-mono text-[11px] text-ink-muted">
+                    <div className="flex items-center gap-1.5 font-mono text-xs text-ink-muted">
                       <span>{role.totalListings} listings</span>
                       {stats.disclosedPayCount > 0 &&
                         stats.lowSampleWarning && (
@@ -347,16 +347,14 @@ export function CareerAtlas({
       </section>
 
       {/* Methodology Footnote */}
-      <p className="text-xs leading-relaxed text-ink-muted">
+      <p className="text-sm leading-relaxed text-ink-muted">
         <strong className="font-semibold text-brand-navy">
           Data transparency:
         </strong>{" "}
         Compensation bars reflect employer-disclosed annual pay from public
-        Wellfound listings collected Nov 15–18, 2026. India (INR) and Global
-        (USD) markets are kept separate so local pay benchmarks stay accurate;
-        when a role only has listings in the other market, an approximate
-        reference conversion is shown alongside the local average. Roles marked
-        with{" "}
+        Wellfound listings collected Nov 15–18, 2026. India and Global markets
+        remain separate, while all salary amounts are shown in USD. Non-USD
+        amounts use approximate fixed exchange rates. Roles marked with{" "}
         <Info size={13} weight="duotone" className="inline text-brand-clay" />{" "}
         have fewer than 10 paid listings in that market.
       </p>

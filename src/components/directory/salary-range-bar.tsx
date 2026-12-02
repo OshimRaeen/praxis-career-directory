@@ -4,26 +4,9 @@ import { motion } from "motion/react";
 import type { MarketCompensationStats } from "@/types/career";
 import { formatCurrencyAmount, formatSalaryRange } from "@/lib/format";
 
-const APPROX_INR_PER_USD = 85;
-
 interface SalaryRangeBarProps {
   primaryStats: MarketCompensationStats;
   fallbackStats: MarketCompensationStats;
-}
-
-function formatConvertedEquiv(
-  min: number,
-  max: number,
-  fromCurrency: "INR" | "USD"
-): string {
-  if (fromCurrency === "INR") {
-    const usdMin = Math.round(min / APPROX_INR_PER_USD);
-    const usdMax = Math.round(max / APPROX_INR_PER_USD);
-    return `≈ ${formatSalaryRange(usdMin, usdMax, "USD")} equiv.`;
-  }
-  const inrMin = Math.round(min * APPROX_INR_PER_USD);
-  const inrMax = Math.round(max * APPROX_INR_PER_USD);
-  return `≈ ${formatSalaryRange(inrMin, inrMax, "INR")} equiv.`;
 }
 
 export function SalaryRangeBar({
@@ -53,20 +36,15 @@ export function SalaryRangeBar({
     }
 
     const sourceLabel =
-      fallbackStats.currency === "INR" ? "India market only" : "Global USD only";
+      fallbackStats.currency === "INR"
+        ? "India market only"
+        : "Global market only";
 
     return (
       <div className="rounded-md border border-line-hairline bg-surface-tint/80 px-3 py-2">
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-brand-clay">
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="font-mono text-xs font-semibold uppercase tracking-wider text-brand-clay">
             {sourceLabel}
-          </span>
-          <span className="tabular-nums-strict font-mono text-[11px] text-ink-muted">
-            {formatConvertedEquiv(
-              fallbackStats.avgMin!,
-              fallbackStats.avgMax!,
-              fallbackStats.currency
-            )}
           </span>
         </div>
         <p className="tabular-nums-strict mt-1 font-mono text-xs font-semibold text-brand-navy">
@@ -75,8 +53,8 @@ export function SalaryRangeBar({
             fallbackStats.avgMax,
             fallbackStats.currency
           )}
-          <span className="ml-1.5 font-sans text-[11px] font-normal text-ink-muted">
-            local avg (not converted rate)
+          <span className="ml-1.5 font-sans text-xs font-normal text-ink-muted">
+            USD annual avg
           </span>
         </p>
       </div>
@@ -104,11 +82,11 @@ export function SalaryRangeBar({
       <div className="flex flex-wrap items-baseline justify-between gap-2">
         <div className="tabular-nums-strict font-mono text-sm font-bold text-brand-navy">
           {formatSalaryRange(avgMin, avgMax, primaryStats.currency)}
-          <span className="ml-1.5 font-sans text-[11px] font-medium text-ink-muted">
+          <span className="ml-1.5 font-sans text-xs font-medium text-ink-muted">
             typical / yr
           </span>
         </div>
-        <span className="rounded bg-surface-tint px-1.5 py-0.5 font-mono text-[10px] font-medium text-ink-muted ring-1 ring-line-hairline">
+        <span className="rounded bg-surface-tint px-1.5 py-0.5 font-mono text-xs font-medium text-ink-muted ring-1 ring-line-hairline">
           {primaryStats.disclosedPayCount} paid{" "}
           {primaryStats.disclosedPayCount === 1 ? "listing" : "listings"}
         </span>
@@ -132,12 +110,12 @@ export function SalaryRangeBar({
       </div>
 
       {/* Clear Left / Right Endpoint Labels */}
-      <div className="tabular-nums-strict flex items-center justify-between font-mono text-[11px] text-ink-muted">
+      <div className="tabular-nums-strict flex items-center justify-between font-mono text-xs text-ink-muted">
         <span>
           Lowest: {formatCurrencyAmount(min, primaryStats.currency)}
         </span>
         {spread === 0 ? (
-          <span className="font-sans text-[10px] text-brand-clay">
+          <span className="font-sans text-xs text-brand-clay">
             Single benchmark
           </span>
         ) : (

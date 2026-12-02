@@ -66,12 +66,12 @@ export function CareerWorkspace({ roles, listings }: CareerWorkspaceProps) {
       </main>
 
       <footer className="border-t border-line-hairline bg-surface-tint py-6">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 text-xs text-ink-muted sm:px-6 lg:px-8">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 text-sm text-ink-muted sm:px-6 lg:px-8">
           <p>
             Praxis Career Atlas · Built for the Birthday Messaging
             Apprenticeship &amp; Mentorship Program
           </p>
-          <p className="font-mono text-[11px]">
+          <p className="font-mono text-xs">
             Dataset snapshot: Nov 15–18, 2026
           </p>
         </div>

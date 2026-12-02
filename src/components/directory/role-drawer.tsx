@@ -74,13 +74,13 @@ export function RoleDrawer({
             {/* Sticky Header */}
             <div className="flex items-start justify-between gap-4 border-b border-line-hairline px-6 py-5">
               <div>
-                <p className="font-mono text-[11px] font-medium uppercase tracking-wider text-brand-clay">
+                <p className="font-mono text-xs font-medium uppercase tracking-wider text-brand-clay">
                   {role.jobFamily}
                 </p>
                 <h2 className="mt-1 text-2xl font-bold tracking-tight text-brand-navy">
                   {role.roleCategory}
                 </h2>
-                <p className="mt-1 text-xs text-ink-muted">
+                <p className="mt-1 text-sm text-ink-muted">
                   {role.totalListings} observed listings · {role.remoteCount}{" "}
                   remote-friendly
                 </p>
@@ -99,23 +99,26 @@ export function RoleDrawer({
             <div className="flex-1 space-y-7 overflow-y-auto px-6 py-6">
               {/* Dual Market Compensation Cards */}
               <section>
-                <h3 className="font-mono text-[11px] font-semibold uppercase tracking-wider text-ink-muted">
+                <h3 className="font-mono text-xs font-semibold uppercase tracking-wider text-ink-muted">
                   Observed Annual Compensation
                 </h3>
                 <div className="mt-3 grid gap-3 sm:grid-cols-2">
                   {[
-                    { label: "India · INR", stats: role.markets.indiaInr },
-                    { label: "Global · USD", stats: role.markets.globalUsd },
+                    {
+                      label: "India market · USD approx.",
+                      stats: role.markets.indiaInr,
+                    },
+                    { label: "Global market · USD", stats: role.markets.globalUsd },
                   ].map(({ label, stats }) => (
                     <div
                       key={label}
                       className="rounded-lg border border-line-hairline bg-surface-tint p-4"
                     >
                       <div className="flex items-center justify-between">
-                        <span className="text-xs font-semibold text-brand-navy">
+                        <span className="text-sm font-semibold text-brand-navy">
                           {label}
                         </span>
-                        <span className="font-mono text-[11px] text-ink-muted">
+                        <span className="font-mono text-xs text-ink-muted">
                           {stats.disclosedPayCount} paid / {stats.listingCount}{" "}
                           total
                         </span>
@@ -130,7 +133,7 @@ export function RoleDrawer({
                               stats.currency
                             )}
                           </p>
-                          <div className="tabular-nums-strict mt-2 flex items-center justify-between border-t border-line-hairline pt-2 font-mono text-[11px] text-ink-muted">
+                          <div className="tabular-nums-strict mt-2 flex items-center justify-between border-t border-line-hairline pt-2 font-mono text-xs text-ink-muted">
                             <span>
                               Start:{" "}
                               {formatCurrencyAmount(
@@ -147,7 +150,7 @@ export function RoleDrawer({
                             </span>
                           </div>
                           {stats.lowSampleWarning && (
-                            <p className="mt-2 flex items-center gap-1.5 text-[11px] text-brand-clay">
+                            <p className="mt-2 flex items-center gap-1.5 text-xs text-brand-clay">
                               <Info size={13} weight="duotone" />
                               Small sample ({stats.disclosedPayCount}) — treat as
                               indicative.
@@ -164,7 +167,7 @@ export function RoleDrawer({
                 </div>
 
                 {/* Equity strip */}
-                <div className="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-lg border border-line-hairline bg-surface-warm px-4 py-3 text-xs">
+                <div className="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-lg border border-line-hairline bg-surface-warm px-4 py-3 text-sm">
                   <div className="flex items-center gap-2 font-medium text-brand-navy">
                     <ChartPieSlice
                       size={16}
@@ -180,7 +183,7 @@ export function RoleDrawer({
                           role.equitySummary.minPercent,
                           role.equitySummary.maxPercent
                         )}
-                        <span className="ml-2 font-sans text-[11px] text-ink-muted">
+                        <span className="ml-2 font-sans text-xs text-ink-muted">
                           ({role.equitySummary.disclosedCount} listings)
                         </span>
                       </>
@@ -196,15 +199,15 @@ export function RoleDrawer({
               {/* Career Guidance */}
               <section className="space-y-4">
                 <div className="flex items-center justify-between">
-                  <h3 className="font-mono text-[11px] font-semibold uppercase tracking-wider text-ink-muted">
+                  <h3 className="font-mono text-xs font-semibold uppercase tracking-wider text-ink-muted">
                     Role Scope &amp; Core Skills
                   </h3>
-                  <span className="rounded bg-surface-tint px-2 py-0.5 text-[11px] text-ink-muted ring-1 ring-line-hairline">
+                  <span className="rounded bg-surface-tint px-2 py-0.5 text-xs text-ink-muted ring-1 ring-line-hairline">
                     General career guidance
                   </span>
                 </div>
 
-                <ul className="space-y-1.5 text-sm text-ink-primary">
+                <ul className="space-y-1.5 text-base text-ink-primary">
                   {role.guidance.responsibilities.map((item) => (
                     <li key={item} className="flex items-start gap-2.5">
                       <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-orange" />
@@ -217,7 +220,7 @@ export function RoleDrawer({
                   {role.guidance.coreSkills.map((skill) => (
                     <span
                       key={skill}
-                      className="rounded-md border border-line-hairline bg-surface-paper px-2.5 py-1 text-xs font-medium text-brand-navy"
+                      className="rounded-md border border-line-hairline bg-surface-paper px-2.5 py-1 text-sm font-medium text-brand-navy"
                     >
                       {skill.replace(/\.$/, "")}
                     </span>
@@ -226,14 +229,14 @@ export function RoleDrawer({
 
                 {role.observedSkills.length > 0 && (
                   <div className="pt-1">
-                    <p className="text-[11px] font-medium text-ink-muted">
+                    <p className="text-xs font-medium text-ink-muted">
                         Tech explicitly named in live job titles:
                     </p>
                     <div className="mt-2 flex flex-wrap gap-1.5">
                       {role.observedSkills.map((skill) => (
                         <span
                           key={skill}
-                          className="rounded-md bg-brand-navy px-2.5 py-1 font-mono text-[11px] font-medium text-white"
+                          className="rounded-md bg-brand-navy px-2.5 py-1 font-mono text-xs font-medium text-white"
                         >
                           {skill}
                         </span>
@@ -245,7 +248,7 @@ export function RoleDrawer({
 
               {/* Career Progression */}
               <section>
-                <h3 className="font-mono text-[11px] font-semibold uppercase tracking-wider text-ink-muted">
+                <h3 className="font-mono text-xs font-semibold uppercase tracking-wider text-ink-muted">
                   Typical Next Steps
                 </h3>
                 <div className="mt-2.5 flex flex-wrap items-center gap-2">
@@ -267,8 +270,8 @@ export function RoleDrawer({
 
               {/* Sample Live Listings */}
               <section>
-                <div className="flex items-center justify-between">
-                  <h3 className="font-mono text-[11px] font-semibold uppercase tracking-wider text-ink-muted">
+                <div className="flex items-center justify-between gap-3">
+                  <h3 className="font-mono text-xs font-semibold uppercase tracking-wider text-ink-muted">
                     Sample Live Listings ({roleListings.length})
                   </h3>
                   <button
@@ -277,7 +280,7 @@ export function RoleDrawer({
                       onClose();
                       onViewRoleListings(role.slug);
                     }}
-                    className="text-xs font-semibold text-brand-cerulean hover:text-brand-navy hover:underline"
+                    className="text-sm font-semibold text-brand-cerulean hover:text-brand-navy hover:underline"
                   >
                     Open all in Job Board
                   </button>
@@ -287,7 +290,7 @@ export function RoleDrawer({
                   {roleListings.slice(0, 5).map((item) => (
                     <div
                       key={item.id}
-                      className="flex items-center justify-between gap-4 px-4 py-3 text-xs"
+                      className="flex items-center justify-between gap-4 px-4 py-3 text-sm"
                     >
                       <div className="min-w-0">
                         <p className="truncate font-semibold text-brand-navy">
@@ -333,7 +336,7 @@ export function RoleDrawer({
 
             {/* Footer Action Bar */}
             <div className="flex flex-wrap items-center justify-between gap-3 border-t border-line-hairline bg-surface-tint px-6 py-4">
-              <p className="text-xs text-ink-muted">
+              <p className="text-sm text-ink-muted">
                 Want a step-by-step plan to reach this role?
               </p>
               <button
@@ -342,7 +345,7 @@ export function RoleDrawer({
                   onClose();
                   onStartRoadmap(role.roleCategory);
                 }}
-                className="inline-flex items-center gap-2 rounded-md bg-brand-orange px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-brand-orange-hover"
+                className="inline-flex items-center gap-2 rounded-md bg-brand-orange px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-brand-orange-hover"
               >
                 <Path size={15} weight="bold" />
                 <span>Build AI Roadmap</span>

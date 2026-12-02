@@ -1,11 +1,20 @@
-export function formatInrLpa(amount: number | null): string {
-  if (amount === null || Number.isNaN(amount)) return "—";
-  if (amount >= 100_000) {
-    const lpa = amount / 100_000;
-    const formatted = Number.isInteger(lpa) ? lpa.toFixed(0) : lpa.toFixed(1);
-    return `₹${formatted}L`;
-  }
-  return `₹${amount.toLocaleString("en-IN")}`;
+const APPROX_USD_RATE: Record<string, number> = {
+  USD: 1,
+  EUR: 1.08,
+  CAD: 0.72,
+  INR: 1 / 85,
+  MYR: 0.22,
+  EGP: 0.02,
+  QAR: 0.27,
+};
+
+export function convertCurrencyToUsd(
+  amount: number | null,
+  currency: string | null
+): number | null {
+  if (amount === null || Number.isNaN(amount) || !currency) return null;
+  const rate = APPROX_USD_RATE[currency];
+  return rate === undefined ? null : amount * rate;
 }
 
 export function formatUsdCompact(amount: number | null): string {
@@ -23,22 +32,9 @@ export function formatCurrencyAmount(
   currency: string | null
 ): string {
   if (amount === null || Number.isNaN(amount)) return "—";
-  if (currency === "INR") return formatInrLpa(amount);
-  if (currency === "USD") return formatUsdCompact(amount);
-
-  const symbolMap: Record<string, string> = {
-    EUR: "€",
-    CAD: "CA$",
-    MYR: "RM ",
-    EGP: "EGP ",
-    QAR: "QAR ",
-  };
-  const prefix = currency ? (symbolMap[currency] ?? `${currency} `) : "";
-  if (amount >= 1_000) {
-    const k = amount / 1_000;
-    return `${prefix}${Number.isInteger(k) ? k.toFixed(0) : k.toFixed(1)}k`;
-  }
-  return `${prefix}${amount.toLocaleString("en-US")}`;
+  const usdAmount = convertCurrencyToUsd(amount, currency);
+  if (usdAmount !== null) return formatUsdCompact(usdAmount);
+  return `${currency ? `${currency} ` : ""}${amount.toLocaleString("en-US")}`;
 }
 
 export function formatSalaryRange(

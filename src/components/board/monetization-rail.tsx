@@ -17,7 +17,7 @@ export function MonetizationRail({ onStartRoadmap }: MonetizationRailProps) {
       {/* 1. Birthday Messaging / Praxis Own Product */}
       <div className="rounded-xl border border-brand-navy bg-brand-navy p-5 text-white">
         <div className="flex items-center justify-between gap-2">
-          <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-brand-cerulean">
+          <span className="font-mono text-xs font-semibold uppercase tracking-[0.14em] text-brand-cerulean">
             Praxis Program
           </span>
           <SealCheck size={18} weight="duotone" className="text-brand-orange" />
@@ -38,7 +38,7 @@ export function MonetizationRail({ onStartRoadmap }: MonetizationRailProps) {
             </span>
             <span className="text-xs text-white/70"> / month</span>
           </div>
-          <span className="font-mono text-[10px] text-brand-cerulean">
+          <span className="font-mono text-xs text-brand-cerulean">
             2 months free on annual
           </span>
         </div>
@@ -56,7 +56,7 @@ export function MonetizationRail({ onStartRoadmap }: MonetizationRailProps) {
 
       {/* 2. Career Consultancy & Custom Roadmap */}
       <div className="rounded-xl border border-line-hairline bg-surface-warm p-5">
-        <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-brand-clay">
+        <p className="font-mono text-xs font-semibold uppercase tracking-[0.14em] text-brand-clay">
           Career Advisory
         </p>
         <h3 className="mt-2 text-sm font-bold text-brand-navy">

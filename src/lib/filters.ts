@@ -1,4 +1,5 @@
 import type { JobListing, MarketRegion, WorkMode } from "@/types/career";
+import { convertCurrencyToUsd } from "@/lib/format";
 
 export type BoardSortOption = "default" | "pay-desc" | "exp-asc";
 
@@ -12,22 +13,11 @@ export interface BoardFilterState {
   sortBy: BoardSortOption;
 }
 
-const APPROX_USD_RATE: Record<string, number> = {
-  USD: 1,
-  EUR: 1.08,
-  CAD: 0.72,
-  INR: 1 / 85,
-  MYR: 0.22,
-  EGP: 0.02,
-  QAR: 0.27,
-};
-
 function normalizedAnnualUsdForSort(listing: JobListing): number {
   const { annualMax, annualMin, currency } = listing.compensation;
   const value = annualMax ?? annualMin;
   if (value === null || !currency) return -1;
-  const rate = APPROX_USD_RATE[currency] ?? 0;
-  return value * rate;
+  return convertCurrencyToUsd(value, currency) ?? -1;
 }
 
 export function filterAndSortListings(

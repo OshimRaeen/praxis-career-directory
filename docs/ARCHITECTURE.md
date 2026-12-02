@@ -10,7 +10,7 @@ The Praxis Career Atlas gives prospective and active apprentices a clear view of
 ## 2. Core Modules
 1. **Career Atlas (Directory View)**
    - 9 role profiles across **Full-Stack Development** (4 roles) and **HR & Recruitment** (5 roles).
-   - Separate **India (INR)** and **Global (USD)** market views so local purchasing power is not distorted by raw FX conversion.
+   - Keep **India** and **Global** market views separate while displaying compensation in USD; non-USD salaries use approximate fixed exchange rates.
    - Self-scaled `Lowest → Typical Avg → Highest` pay bars and slide-over role drawers with responsibilities, skills, next roles, and sample listings.
 2. **Global Job Board (95 Listings)**
    - Multi-facet filtering by search query, role category, region, work mode, disclosed equity, and verified annual pay.

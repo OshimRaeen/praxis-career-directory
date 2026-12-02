@@ -3,7 +3,7 @@
 Global Job Directory, Live Startup Job Board, and AI Career Roadmap Builder for the **Praxis Apprenticeship & Mentorship Platform** (`praxis.birthdaymessaging.io`).
 
 ## Features
-- **Career Atlas:** Compare 9 career tracks across Full-Stack Development and HR & Recruitment with separate India (INR) and Global (USD) compensation bands, equity summaries, and role detail drawers.
+- **Career Atlas:** Compare 9 career tracks across Full-Stack Development and HR & Recruitment with separate India and Global market views, USD-converted compensation bands, equity summaries, and role detail drawers.
 - **Global Job Board:** Filter and sort 95 real Wellfound listings by role, region, work mode, disclosed equity, and verified annual pay, alongside Praxis partner and program modules.
 - **AI Career Roadmap Builder:** Generates a 4-phase milestone roadmap tailored to a user's current stage, weekly commitment, and target role.
 
