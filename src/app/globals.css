@@ -1,46 +1,99 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --brand-navy: #102a43;
+  --brand-navy-deep: #0b1f33;
+  --brand-orange: #e75a0f;
+  --brand-orange-hover: #cf4d09;
+  --brand-clay: #c37450;
+  --brand-cerulean: #4a94bf;
+
+  --ink-primary: #122a41;
+  --ink-muted: #525866;
+  --ink-subtle: #788292;
+
+  --surface-paper: #ffffff;
+  --surface-tint: #f7f9fb;
+  --surface-warm: #fdf8f5;
+  --line-hairline: #e4e9ef;
+  --line-strong: #cbd5e1;
+}
+
+.dark {
+  --brand-navy: #102a43;
+  --brand-navy-deep: #081524;
+  --brand-orange: #f06a22;
+  --brand-orange-hover: #e75a0f;
+  --brand-clay: #e3926b;
+  --brand-cerulean: #6bb5de;
+
+  --ink-primary: #f1f5f9;
+  --ink-muted: #a6b4c4;
+  --ink-subtle: #7d8ea3;
+
+  --surface-paper: #0b1623;
+  --surface-tint: #112031;
+  --surface-warm: #1d1a19;
+  --line-hairline: #1e3248;
+  --line-strong: #2e4661;
+}
 
 @theme inline {
-  --color-brand-navy: #102a43;
-  --color-brand-navy-deep: #0b1f33;
-  --color-brand-orange: #e75a0f;
-  --color-brand-orange-hover: #cf4d09;
-  --color-brand-clay: #c37450;
-  --color-brand-cerulean: #4a94bf;
+  --color-brand-navy: var(--brand-navy);
+  --color-brand-navy-deep: var(--brand-navy-deep);
+  --color-brand-orange: var(--brand-orange);
+  --color-brand-orange-hover: var(--brand-orange-hover);
+  --color-brand-clay: var(--brand-clay);
+  --color-brand-cerulean: var(--brand-cerulean);
 
-  --color-ink-primary: #122a41;
-  --color-ink-muted: #656a73;
-  --color-ink-subtle: #8b939e;
+  --color-ink-primary: var(--ink-primary);
+  --color-ink-muted: var(--ink-muted);
+  --color-ink-subtle: var(--ink-subtle);
 
-  --color-surface-paper: #ffffff;
-  --color-surface-tint: #f7f9fb;
-  --color-surface-warm: #fdf8f5;
-  --color-line-hairline: #e4e9ef;
-  --color-line-strong: #cbd5e1;
+  --color-surface-paper: var(--surface-paper);
+  --color-surface-tint: var(--surface-tint);
+  --color-surface-warm: var(--surface-warm);
+  --color-line-hairline: var(--line-hairline);
+  --color-line-strong: var(--line-strong);
 
   --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-ibm-mono), ui-monospace, SFMono-Regular, monospace;
-
-  --text-xs: 0.875rem;
-  --text-xs--line-height: 1.25rem;
-  --text-sm: 1rem;
-  --text-sm--line-height: 1.5rem;
-  --text-base: 1.125rem;
-  --text-base--line-height: 1.75rem;
 }
 
 @layer base {
+  /* Responsive root scaling to address small text on mobile (110%) and laptops (122%) */
   html {
-    background-color: var(--color-surface-paper);
-    color: var(--color-ink-primary);
+    font-size: 110%;
+    background-color: var(--surface-paper);
+    color: var(--ink-primary);
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
   }
 
-  ::selection {
-    background-color: rgba(231, 90, 15, 0.14);
-    color: #102a43;
+  @media (min-width: 1024px) {
+    html {
+      font-size: 122%;
+    }
   }
+
+  ::selection {
+    background-color: rgba(231, 90, 15, 0.2);
+    color: var(--ink-primary);
+  }
+}
+
+/* Keep brand-navy text readable in dark mode without altering dark-navy backgrounds */
+.dark .text-brand-navy {
+  color: #f1f5f9;
+}
+
+.dark .hover\:text-brand-navy:hover {
+  color: #ffffff;
+}
+
+.dark .border-brand-navy {
+  border-color: #3a5675;
 }
 
 .tabular-nums-strict {

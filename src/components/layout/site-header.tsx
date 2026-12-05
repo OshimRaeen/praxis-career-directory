@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "motion/react";
 import {
   ArrowUpRight,
@@ -7,7 +8,7 @@ import {
   Compass,
   Path,
 } from "@phosphor-icons/react";
-import { PraxisMark } from "@/components/icons/praxis-mark";
+import { ThemeToggle } from "@/components/theme/theme-toggle";
 
 export type WorkspaceTab = "directory" | "board" | "roadmap";
 
@@ -36,7 +37,7 @@ export function SiteHeader({
     <header className="sticky top-0 z-40 bg-surface-paper/95 backdrop-blur-md">
       {/* Top Praxis utility strip */}
       <div className="bg-brand-navy text-white">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-2 text-sm sm:px-6 lg:px-8">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-2 text-xs sm:px-6 lg:px-8">
           <p className="truncate text-white/90">
             Real compensation benchmarks &amp; career outcomes for Praxis
             apprentices and mentees.
@@ -48,7 +49,7 @@ export function SiteHeader({
             className="inline-flex shrink-0 items-center gap-1 font-medium text-brand-cerulean underline-offset-4 transition-colors hover:text-white hover:underline"
           >
             <span>Main Platform</span>
-            <ArrowUpRight size={13} weight="bold" />
+            <ArrowUpRight size={14} weight="bold" />
           </a>
         </div>
       </div>
@@ -59,9 +60,16 @@ export function SiteHeader({
           <button
             type="button"
             onClick={() => onTabChange("directory")}
-            className="group flex items-center gap-2.5 text-left focus:outline-none"
+            className="group flex items-center gap-3 text-left focus:outline-none"
           >
-            <PraxisMark className="h-8 w-8 transition-transform duration-200 group-hover:scale-[1.03]" />
+            <Image
+              src="/logo.png"
+              alt="Praxis logo"
+              width={36}
+              height={36}
+              priority
+              className="h-9 w-9 rounded-md object-contain transition-transform duration-200 group-hover:scale-[1.03]"
+            />
             <div>
               <div className="flex items-baseline gap-2">
                 <span className="text-base font-bold tracking-tight text-brand-navy">
@@ -107,7 +115,7 @@ export function SiteHeader({
                     />
                   )}
                   <Icon
-                    size={15}
+                    size={16}
                     weight={isActive ? "duotone" : "regular"}
                     className={`relative z-10 ${
                       isActive ? "text-brand-orange" : "text-ink-muted"
@@ -124,16 +132,19 @@ export function SiteHeader({
             })}
           </nav>
 
-          {/* Primary Praxis CTA */}
-          <a
-            href="https://praxis.birthdaymessaging.io"
-            target="_blank"
-            rel="noreferrer"
-            className="hidden items-center gap-1.5 rounded-md bg-brand-orange px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-brand-orange-hover md:inline-flex"
-          >
-            <span>Choose Your Path</span>
-            <ArrowUpRight size={14} weight="bold" />
-          </a>
+          {/* Right Actions: Theme Toggle + CTA */}
+          <div className="flex items-center gap-2.5">
+            <ThemeToggle />
+            <a
+              href="https://praxis.birthdaymessaging.io"
+              target="_blank"
+              rel="noreferrer"
+              className="hidden items-center gap-1.5 rounded-md bg-brand-orange px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-brand-orange-hover md:inline-flex"
+            >
+              <span>Choose Your Path</span>
+              <ArrowUpRight size={15} weight="bold" />
+            </a>
+          </div>
         </div>
       </div>
     </header>
