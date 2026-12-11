@@ -1,4 +1,9 @@
-export type JobFamily = "Full-Stack Development" | "HR & Recruitment";
+export type JobFamily =
+  | "Full-Stack Development"
+  | "HR & Recruitment"
+  | "DevOps"
+  | "Accounting"
+  | "Business";
 
 export type WorkMode = "Remote" | "On-site" | "Hybrid / Flexible" | "Not stated";
 

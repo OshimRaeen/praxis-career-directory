@@ -72,7 +72,7 @@ export function CareerWorkspace({ roles, listings }: CareerWorkspaceProps) {
             Apprenticeship &amp; Mentorship Program
           </p>
           <p className="font-mono text-xs">
-            Dataset snapshot: Nov 15–18, 2026
+            Dataset snapshot: Nov 15– Dec 11, 2026
           </p>
         </div>
       </footer>

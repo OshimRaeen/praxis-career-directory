@@ -1,0 +1,52 @@
+/* ──────────────────────────────────────────────────────────────────────────
+   OPTIONAL — the larger text used on the Praxis site.
+
+     @import "tailwindcss";
+     @import "@ctmmediagroup/ui/theme.css";
+     @import "@ctmmediagroup/ui/large-text.css";
+
+   Text, and the spacing around it, is 110% on a phone and grows smoothly with
+   the screen up to 140% on a laptop / desktop (reached at 1434px wide).
+   The screen-size steps (sm: md: lg: xl: 2xl:) are widened to match. If you
+   change 110% or 140%, the steps must be recalculated too.
+   ────────────────────────────────────────────────────────────────────────── */
+@theme static {
+  --breakpoint-sm: 47.5rem;    /*  760px */
+  --breakpoint-md: 60rem;      /*  960px */
+  --breakpoint-lg: 89.625rem;  /* 1434px */
+  --breakpoint-xl: 112rem;     /* 1792px */
+  --breakpoint-2xl: 134.5rem;  /* 2152px */
+}
+
+html {
+  font-size: clamp(110%, calc(110% + (100vw - 480px) * 0.00503), 140%);
+}
+/* The few fixed-size small labels follow the setting above too. */
+.text-\[10px\] { font-size: 0.625rem; }
+.text-\[11px\] { font-size: 0.6875rem; }
+/* ──────────────────────────────────────────────────────────────────────────
+   OPTIONAL — the larger text used on the Praxis site.
+
+     @import "tailwindcss";
+     @import "@ctmmediagroup/ui/theme.css";
+     @import "@ctmmediagroup/ui/large-text.css";
+
+   Text, and the spacing around it, is 110% on a phone and grows smoothly with
+   the screen up to 140% on a laptop / desktop (reached at 1434px wide).
+   The screen-size steps (sm: md: lg: xl: 2xl:) are widened to match. If you
+   change 110% or 140%, the steps must be recalculated too.
+   ────────────────────────────────────────────────────────────────────────── */
+@theme static {
+  --breakpoint-sm: 47.5rem;    /*  760px */
+  --breakpoint-md: 60rem;      /*  960px */
+  --breakpoint-lg: 89.625rem;  /* 1434px */
+  --breakpoint-xl: 112rem;     /* 1792px */
+  --breakpoint-2xl: 134.5rem;  /* 2152px */
+}
+
+html {
+  font-size: clamp(110%, calc(110% + (100vw - 480px) * 0.00503), 140%);
+}
+/* The few fixed-size small labels follow the setting above too. */
+.text-\[10px\] { font-size: 0.625rem; }
+.text-\[11px\] { font-size: 0.6875rem; }

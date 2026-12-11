@@ -95,11 +95,70 @@ function buildGroundedFallback(
     ? matchedRole.observedSkills
     : coreSkills.slice(0, 4);
 
+  const family = matchedRole?.jobFamily;
   const isTech =
-    matchedRole?.jobFamily === "Full-Stack Development" ||
-    /developer|engineer|stack|frontend|backend/i.test(input.targetRole);
+    family === "Full-Stack Development" ||
+    family === "DevOps" ||
+    /developer|engineer|stack|frontend|backend|devops|cloud|sre/i.test(
+      input.targetRole
+    );
+  const isAccounting =
+    family === "Accounting" ||
+    /accountant|finance|financial|audit|tax|ca\b/i.test(input.targetRole);
+  const isBusiness =
+    family === "Business" ||
+    /business|sales|operations|analyst/i.test(input.targetRole);
 
-  const totalWeeks = input.weeklyHours >= 20 ? 16 : input.weeklyHours >= 12 ? 22 : 28;
+  const phase1Deliverables = isTech
+    ? [
+        "Build and deploy one clean project or automated CI/CD pipeline with proper Git hygiene",
+        "Document architecture, infrastructure choices, and edge cases in a public README",
+        "Complete 20 targeted fundamentals exercises aligned with the core stack",
+      ]
+    : isAccounting
+      ? [
+          "Build a sample monthly close workbook with bank, AP/AR, and ledger reconciliations",
+          "Set up a clean chart of accounts and sample tax/GST filing checklist in Zoho Books or Excel",
+          "Document core compliance controls and financial statement workflows",
+        ]
+      : isBusiness
+        ? [
+            "Write a structured BRD/KPI tracker or outbound B2B prospect list with clear qualification criteria",
+            "Build an operational dashboard in Excel/Sheets or Power BI from a realistic dataset",
+            "Document 3 repeatable commercial or business-analysis workflows",
+          ]
+        : [
+            "Draft a standard end-to-end hiring & onboarding checklist template",
+            "Build a clean candidate tracking sheet with structured evaluation rubrics",
+            "Document 3 core HR/recruitment workflows relevant to startups",
+          ];
+
+  const phase2Deliverables = isTech
+    ? [
+        "Ship a production-grade build with monitoring, validation, and repeatable deployments",
+        "Add automated checks, error handling, and clean operational/API documentation",
+        "Run a peer or mentor review and resolve all structural feedback",
+      ]
+    : isAccounting
+      ? [
+          "Prepare a complete 3-statement MIS pack (P&L, Balance Sheet, Cash Flow) with variance commentary",
+          "Create a 12-month startup budget and cash-runway forecast model",
+          "Walk through a mock audit or tax-compliance review with a mentor",
+        ]
+      : isBusiness
+        ? [
+            "Deliver an end-to-end case study: requirements/pipeline discovery through measurable outcome",
+            "Run a simulated stakeholder pitch, UAT walkthrough, or B2B discovery call review",
+            "Create reusable SOPs and performance tracking templates",
+          ]
+        : [
+            "Design a full role scorecard and structured interview guide for two startup roles",
+            "Simulate a sourcing pipeline with boolean search strings and outreach templates",
+            "Prepare a short compliance and employee-relations case brief",
+          ];
+
+  const totalWeeks =
+    input.weeklyHours >= 20 ? 16 : input.weeklyHours >= 12 ? 22 : 28;
   const phaseWeeks = Math.round(totalWeeks / 4);
 
   return {
@@ -111,34 +170,15 @@ function buildGroundedFallback(
         phase: "Phase 1 · Core Foundations",
         duration: `Weeks 1–${phaseWeeks}`,
         focus: `Close foundational gaps required for ${input.targetRole} day-to-day workflows.`,
-        deliverables: isTech
-          ? [
-              "Build and deploy one clean CRUD application with proper Git commit hygiene",
-              "Document architecture decisions and edge cases in a public README",
-              "Complete 20 targeted fundamentals exercises aligned with the core stack",
-            ]
-          : [
-              "Draft a standard end-to-end hiring & onboarding checklist template",
-              "Build a clean candidate tracking sheet with structured evaluation rubrics",
-              "Document 3 core HR/recruitment workflows relevant to startups",
-            ],
+        deliverables: phase1Deliverables,
         skills: coreSkills.slice(0, 4),
       },
       {
         phase: "Phase 2 · Applied Production Work",
         duration: `Weeks ${phaseWeeks + 1}–${phaseWeeks * 2}`,
-        focus: "Ship realistic, multi-part work that mirrors startup team expectations.",
-        deliverables: isTech
-          ? [
-              "Ship a full-featured project incorporating auth, validation, and responsive UI",
-              "Add automated checks, error handling, and clean API documentation",
-              "Run a peer or mentor code review and resolve all structural feedback",
-            ]
-          : [
-              "Design a full role scorecard and structured interview guide for two startup roles",
-              "Simulate a sourcing pipeline with boolean search strings and outreach templates",
-              "Prepare a short compliance and employee-relations case brief",
-            ],
+        focus:
+          "Ship realistic, multi-part work that mirrors startup team expectations.",
+        deliverables: phase2Deliverables,
         skills: observed.slice(0, 4),
       },
       {
@@ -161,7 +201,11 @@ function buildGroundedFallback(
           "Apply selectively to 15–20 well-matched roles with tailored project links",
           "Prepare compensation and equity negotiation notes using Career Atlas ranges",
         ],
-        skills: ["Structured communication", "Portfolio presentation", "Offer evaluation"],
+        skills: [
+          "Structured communication",
+          "Portfolio presentation",
+          "Offer evaluation",
+        ],
       },
     ],
     praxisAlignment: `Within the Praxis Apprenticeship, Phases 2 and 3 map directly to real client/team modules—giving you mentor code/workflow reviews and verifiable work samples before you enter the ${input.market} hiring pipeline.`,

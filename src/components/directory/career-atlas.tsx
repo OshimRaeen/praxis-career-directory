@@ -24,7 +24,14 @@ interface CareerAtlasProps {
 type FamilyFilter = "All" | JobFamily;
 type MarketView = "indiaInr" | "globalUsd";
 
-const COMING_SOON_TRACKS = ["DevOps", "Accounting", "Business"];
+const JOB_FAMILIES: readonly FamilyFilter[] = [
+  "All",
+  "Full-Stack Development",
+  "HR & Recruitment",
+  "DevOps",
+  "Accounting",
+  "Business",
+];
 
 export function CareerAtlas({
   roles,
@@ -71,10 +78,10 @@ export function CareerAtlas({
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <div className="max-w-2xl">
             <p className="font-mono text-xs font-semibold uppercase tracking-[0.14em] text-brand-clay">
-              Praxis Outcome Directory
+              Praxis Outcome Directory · 5 Tracks Live
             </p>
             <h1 className="mt-2.5 text-3xl font-extrabold tracking-tight text-brand-navy sm:text-4xl">
-              Explore where your apprenticeship & Mentorship can take you.
+              Explore where your apprenticeship &amp; Mentorship can take you.
             </h1>
             <p className="mt-3 text-sm leading-relaxed text-ink-muted sm:text-base">
               Compare starting salaries, average pay bands, startup equity
@@ -133,7 +140,7 @@ export function CareerAtlas({
             type="text"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search role, skill, or stack (e.g. React, HR)..."
+            placeholder="Search role, skill, or stack (e.g. React, Terraform, GST, HR)..."
             className="w-full rounded-lg border border-line-hairline bg-surface-paper py-2.5 pr-4 pl-10 text-sm text-brand-navy placeholder:text-ink-subtle focus:border-brand-navy focus:outline-none"
           />
         </div>
@@ -182,12 +189,10 @@ export function CareerAtlas({
         </div>
       </section>
 
-      {/* Job Family Filter Strip + Phase 2 Tracks */}
+      {/* Job Family Filter Strip */}
       <section className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex flex-wrap items-center gap-2">
-          {(
-            ["All", "Full-Stack Development", "HR & Recruitment"] as const
-          ).map((item) => {
+          {JOB_FAMILIES.map((item) => {
             const active = family === item;
             return (
               <button
@@ -206,17 +211,9 @@ export function CareerAtlas({
           })}
         </div>
 
-        <div className="flex flex-wrap items-center gap-1.5 text-xs text-ink-subtle">
-          <span>Expanding next:</span>
-          {COMING_SOON_TRACKS.map((track) => (
-            <span
-              key={track}
-              className="rounded border border-dashed border-line-strong px-2 py-0.5 font-mono text-xs text-ink-muted"
-            >
-              {track}
-            </span>
-          ))}
-        </div>
+        <p className="font-mono text-xs text-ink-subtle">
+          Showing {filteredRoles.length} of {roles.length} tracks
+        </p>
       </section>
 
       {/* Editorial Ledger Table */}
@@ -247,7 +244,8 @@ export function CareerAtlas({
               No career tracks match &ldquo;{query}&rdquo;
             </p>
             <p className="mt-1 text-xs text-ink-muted">
-              Try searching for Frontend, Backend, Full-Stack, HR, or Recruiter.
+              Try searching for Frontend, DevOps, Accountant, Business Analyst,
+              or HR.
             </p>
           </div>
         ) : (
@@ -352,9 +350,9 @@ export function CareerAtlas({
           Data transparency:
         </strong>{" "}
         Compensation bars reflect employer-disclosed annual pay from public
-        Wellfound listings collected Nov 15–18, 2026. India and Global markets
-        remain separate, while all salary amounts are shown in USD. Non-USD
-        amounts use approximate fixed exchange rates. Roles marked with{" "}
+        Wellfound listings collected Nov 15 – Dec 11, 2026. India and Global
+        markets remain separate, while all salary amounts are shown in USD.
+        Non-USD amounts use approximate fixed exchange rates. Roles marked with{" "}
         <Info size={13} weight="duotone" className="inline text-brand-clay" />{" "}
         have fewer than 10 paid listings in that market.
       </p>

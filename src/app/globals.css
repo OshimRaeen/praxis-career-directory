@@ -1,91 +1,31 @@
 @import "tailwindcss";
-@custom-variant dark (&:where(.dark, .dark *));
-
-:root {
-  --brand-navy: #102a43;
-  --brand-navy-deep: #0b1f33;
-  --brand-orange: #e75a0f;
-  --brand-orange-hover: #cf4d09;
-  --brand-clay: #c37450;
-  --brand-cerulean: #4a94bf;
-
-  --ink-primary: #122a41;
-  --ink-muted: #525866;
-  --ink-subtle: #788292;
-
-  --surface-paper: #ffffff;
-  --surface-tint: #f7f9fb;
-  --surface-warm: #fdf8f5;
-  --line-hairline: #e4e9ef;
-  --line-strong: #cbd5e1;
-}
-
-.dark {
-  --brand-navy: #102a43;
-  --brand-navy-deep: #081524;
-  --brand-orange: #f06a22;
-  --brand-orange-hover: #e75a0f;
-  --brand-clay: #e3926b;
-  --brand-cerulean: #6bb5de;
-
-  --ink-primary: #f1f5f9;
-  --ink-muted: #a6b4c4;
-  --ink-subtle: #7d8ea3;
-
-  --surface-paper: #0b1623;
-  --surface-tint: #112031;
-  --surface-warm: #1d1a19;
-  --line-hairline: #1e3248;
-  --line-strong: #2e4661;
-}
+@import "../styles/bm-theme.css";
+@import "../styles/bm-large-text.css";
 
 @theme inline {
-  --color-brand-navy: var(--brand-navy);
-  --color-brand-navy-deep: var(--brand-navy-deep);
-  --color-brand-orange: var(--brand-orange);
-  --color-brand-orange-hover: var(--brand-orange-hover);
-  --color-brand-clay: var(--brand-clay);
-  --color-brand-cerulean: var(--brand-cerulean);
+  --color-brand-navy: var(--color-navy);
+  --color-brand-navy-deep: var(--color-navy-deep);
+  --color-brand-orange: var(--color-accent);
+  --color-brand-orange-hover: var(--color-accent-hover);
+  --color-brand-clay: var(--color-accent-ink);
+  --color-brand-cerulean: var(--color-sky-ink);
 
-  --color-ink-primary: var(--ink-primary);
-  --color-ink-muted: var(--ink-muted);
-  --color-ink-subtle: var(--ink-subtle);
+  --color-ink-primary: var(--color-ink);
+  --color-ink-muted: var(--color-body);
+  --color-ink-subtle: var(--color-slate-500);
 
-  --color-surface-paper: var(--surface-paper);
-  --color-surface-tint: var(--surface-tint);
-  --color-surface-warm: var(--surface-warm);
-  --color-line-hairline: var(--line-hairline);
-  --color-line-strong: var(--line-strong);
+  --color-surface-paper: var(--color-surface);
+  --color-surface-tint: var(--color-soft);
+  --color-surface-warm: var(--color-orange-50);
+  --color-line-hairline: var(--color-slate-200);
+  --color-line-strong: var(--color-slate-300);
 
-  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
-  --font-mono: var(--font-ibm-mono), ui-monospace, SFMono-Regular, monospace;
+  --font-sans: var(--font-jakarta), "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 }
 
-@layer base {
-  /* Responsive root scaling to address small text on mobile (110%) and laptops (122%) */
-  html {
-    font-size: 110%;
-    background-color: var(--surface-paper);
-    color: var(--ink-primary);
-    -webkit-font-smoothing: antialiased;
-    text-rendering: optimizeLegibility;
-  }
-
-  @media (min-width: 1024px) {
-    html {
-      font-size: 122%;
-    }
-  }
-
-  ::selection {
-    background-color: rgba(231, 90, 15, 0.2);
-    color: var(--ink-primary);
-  }
-}
-
-/* Keep brand-navy text readable in dark mode without altering dark-navy backgrounds */
 .dark .text-brand-navy {
-  color: #f1f5f9;
+  color: var(--color-ink);
 }
 
 .dark .hover\:text-brand-navy:hover {
@@ -93,10 +33,51 @@
 }
 
 .dark .border-brand-navy {
-  border-color: #3a5675;
+  border-color: var(--color-slate-300);
 }
 
 .tabular-nums-strict {
   font-variant-numeric: tabular-nums;
   font-feature-settings: "tnum" 1, "zero" 1;
+}
+/* ── Typography-only scale (keeps spacing/padding/grids locked) ─────────── */
+:root {
+  --text-scale: 1;
+  --heading-scale: 1;
+}
+
+html[data-text-scale="sm"] {
+  --text-scale: 0.92;
+  --heading-scale: 0.95;
+}
+
+html[data-text-scale="md"] {
+  --text-scale: 1;
+  --heading-scale: 1;
+}
+
+html[data-text-scale="lg"] {
+  --text-scale: 1.12;
+  --heading-scale: 1.06;
+}
+
+html[data-text-scale="xl"] {
+  --text-scale: 1.22;
+  --heading-scale: 1.12;
+}
+
+html[data-text-scale] {
+  --text-xs: calc(0.75rem * var(--text-scale));
+  --text-sm: calc(0.875rem * var(--text-scale));
+  --text-base: calc(1rem * var(--text-scale));
+  --text-lg: calc(1.125rem * var(--text-scale));
+  --text-xl: calc(1.25rem * var(--heading-scale));
+  --text-2xl: calc(1.5rem * var(--heading-scale));
+  --text-3xl: calc(1.875rem * var(--heading-scale));
+  --text-4xl: calc(2.25rem * var(--heading-scale));
+}
+
+/* Prevent long technical titles or badges from overflowing at 122% */
+h1, h2, h3, p, li {
+  overflow-wrap: break-word;
 }

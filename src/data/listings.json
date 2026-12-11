@@ -3426,5 +3426,1293 @@
       "assumed_usd"
     ],
     "notes": "Currency symbol is '$'; assumed USD. Posted about 2 months before collection."
+  },
+  {
+    "id": "L-096",
+    "jobFamily": "DevOps",
+    "roleCategory": "DevOps Engineer",
+    "roleSlug": "devops-engineer",
+    "title": "DevOps Engineer",
+    "seniority": "Senior",
+    "company": "TransFi",
+    "skills": [
+      "AWS",
+      "Terraform",
+      "Ansible",
+      "Linux"
+    ],
+    "experienceYears": 6,
+    "employmentType": "Full-time",
+    "region": "India",
+    "country": "India",
+    "location": "India",
+    "workMode": "Remote",
+    "compensation": {
+      "disclosed": true,
+      "currency": "INR",
+      "payPeriod": "Year",
+      "rawMin": 2000000,
+      "rawMax": 3000000,
+      "annualMin": 2000000,
+      "annualMax": 3000000
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/2857351-devops-and-it-services-lead",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [],
+    "notes": null
+  },
+  {
+    "id": "L-097",
+    "jobFamily": "DevOps",
+    "roleCategory": "DevOps Engineer",
+    "roleSlug": "devops-engineer",
+    "title": "DevOps Engineer II",
+    "seniority": "Not stated",
+    "company": "Hackerrank",
+    "skills": [
+      "AWS",
+      "Terraform",
+      "Docker",
+      "Kubernetes"
+    ],
+    "experienceYears": 3,
+    "employmentType": "Full-time",
+    "region": "India",
+    "country": "India",
+    "location": "India",
+    "workMode": "Remote",
+    "compensation": {
+      "disclosed": false,
+      "currency": null,
+      "payPeriod": null,
+      "rawMin": null,
+      "rawMax": null,
+      "annualMin": null,
+      "annualMax": null
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/4114858-devops-engineer-ii",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [],
+    "notes": "No salary disclosed on listing."
+  },
+  {
+    "id": "L-098",
+    "jobFamily": "DevOps",
+    "roleCategory": "DevOps Engineer",
+    "roleSlug": "devops-engineer",
+    "title": "DevOps Engineer – Azure | Terraform | GitLab CI/CD",
+    "seniority": "Not stated",
+    "company": "Equative Solutions",
+    "skills": [
+      "Azure",
+      "Terraform",
+      "GitLab CI/CD",
+      "Linux"
+    ],
+    "experienceYears": 5,
+    "employmentType": "Full-time",
+    "region": "India",
+    "country": "India",
+    "location": "Pune",
+    "workMode": "On-site",
+    "compensation": {
+      "disclosed": true,
+      "currency": "INR",
+      "payPeriod": "Year",
+      "rawMin": 1500000,
+      "rawMax": 1800000,
+      "annualMin": 1500000,
+      "annualMax": 1800000
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/5137927-devops-engineer-azure-terraform-gitlab-ci-cd",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [],
+    "notes": null
+  },
+  {
+    "id": "L-099",
+    "jobFamily": "DevOps",
+    "roleCategory": "DevOps Engineer",
+    "roleSlug": "devops-engineer",
+    "title": "DevOps Tower Lead – On-Premises Platform & Reliability",
+    "seniority": "Lead/Manager",
+    "company": "Xohani Solutions",
+    "skills": [
+      "Jenkins",
+      "Terraform",
+      "Docker",
+      "Kubernetes"
+    ],
+    "experienceYears": null,
+    "employmentType": "Full-time",
+    "region": "India",
+    "country": "India",
+    "location": "Mumbai",
+    "workMode": "On-site",
+    "compensation": {
+      "disclosed": true,
+      "currency": "INR",
+      "payPeriod": "Year",
+      "rawMin": 900000,
+      "rawMax": 3000000,
+      "annualMin": 900000,
+      "annualMax": 3000000
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/5038704-devops-tower-lead-on-premises-platform-reliability",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [],
+    "notes": null
+  },
+  {
+    "id": "L-100",
+    "jobFamily": "DevOps",
+    "roleCategory": "DevOps Engineer",
+    "roleSlug": "devops-engineer",
+    "title": "Principal DevOps Engineer",
+    "seniority": "Lead/Manager",
+    "company": "Memorang",
+    "skills": [
+      "TypeScript",
+      "Python",
+      "Go",
+      "DevSecOps"
+    ],
+    "experienceYears": 6,
+    "employmentType": "Full-time",
+    "region": "International",
+    "country": "United States",
+    "location": "Los Angeles",
+    "workMode": "Remote",
+    "compensation": {
+      "disclosed": true,
+      "currency": "USD",
+      "payPeriod": "Year",
+      "rawMin": 150000,
+      "rawMax": 200000,
+      "annualMin": 150000,
+      "annualMax": 200000
+    },
+    "equity": {
+      "disclosed": true,
+      "minPercent": 0.0,
+      "maxPercent": 0.5,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/4546481-principal-devops-engineer",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [],
+    "notes": null
+  },
+  {
+    "id": "L-101",
+    "jobFamily": "DevOps",
+    "roleCategory": "Site Reliability Engineer (SRE)",
+    "roleSlug": "site-reliability-engineer-sre",
+    "title": "Site Reliability Engineer",
+    "seniority": "Not stated",
+    "company": "LAABH",
+    "skills": [],
+    "experienceYears": 4,
+    "employmentType": "Full-time",
+    "region": "India",
+    "country": "India",
+    "location": "Bengaluru",
+    "workMode": "On-site",
+    "compensation": {
+      "disclosed": true,
+      "currency": "INR",
+      "payPeriod": "Year",
+      "rawMin": 2500000,
+      "rawMax": 3000000,
+      "annualMin": 2500000,
+      "annualMax": 3000000
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/5206221-site-reliability-engineer",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [],
+    "notes": null
+  },
+  {
+    "id": "L-102",
+    "jobFamily": "DevOps",
+    "roleCategory": "Site Reliability Engineer (SRE)",
+    "roleSlug": "site-reliability-engineer-sre",
+    "title": "Senior Site Reliability Engineer",
+    "seniority": "Senior",
+    "company": "Cross River",
+    "skills": [
+      "AWS",
+      "Terraform"
+    ],
+    "experienceYears": 8,
+    "employmentType": "Full-time",
+    "region": "International",
+    "country": "United States",
+    "location": "Fort Lee",
+    "workMode": "Remote",
+    "compensation": {
+      "disclosed": true,
+      "currency": "USD",
+      "payPeriod": "Year",
+      "rawMin": 160000,
+      "rawMax": 200000,
+      "annualMin": 160000,
+      "annualMax": 200000
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/4634379-senior-site-reliability-engineer",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [],
+    "notes": null
+  },
+  {
+    "id": "L-103",
+    "jobFamily": "DevOps",
+    "roleCategory": "Site Reliability Engineer (SRE)",
+    "roleSlug": "site-reliability-engineer-sre",
+    "title": "Devops SRE Engineer",
+    "seniority": "Not stated",
+    "company": "Tata Consultancy Services",
+    "skills": [
+      "Jenkins",
+      "GitHub Actions",
+      "PostgreSQL"
+    ],
+    "experienceYears": 0,
+    "employmentType": "Full-time",
+    "region": "International",
+    "country": "United States",
+    "location": "Austin",
+    "workMode": "On-site",
+    "compensation": {
+      "disclosed": true,
+      "currency": "USD",
+      "payPeriod": "Year",
+      "rawMin": 70000,
+      "rawMax": 130000,
+      "annualMin": 70000,
+      "annualMax": 130000
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/4335360-devops-sre-engineer",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [],
+    "notes": null
+  },
+  {
+    "id": "L-104",
+    "jobFamily": "DevOps",
+    "roleCategory": "Cloud Engineer",
+    "roleSlug": "cloud-engineer",
+    "title": "Senior Azure Cloud Engineer",
+    "seniority": "Senior",
+    "company": "Steinn Labs",
+    "skills": [
+      "Azure",
+      "Terraform",
+      "PowerShell"
+    ],
+    "experienceYears": 3,
+    "employmentType": "Full-time",
+    "region": "India",
+    "country": "India",
+    "location": "Pune",
+    "workMode": "Remote",
+    "compensation": {
+      "disclosed": true,
+      "currency": "INR",
+      "payPeriod": "Year",
+      "rawMin": 500000,
+      "rawMax": 1200000,
+      "annualMin": 500000,
+      "annualMax": 1200000
+    },
+    "equity": {
+      "disclosed": true,
+      "minPercent": 1.0,
+      "maxPercent": 2.0,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/5133355-senior-azure-cloud-engineer",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [],
+    "notes": null
+  },
+  {
+    "id": "L-105",
+    "jobFamily": "DevOps",
+    "roleCategory": "Cloud Engineer",
+    "roleSlug": "cloud-engineer",
+    "title": "Cloud Engineer",
+    "seniority": "Not stated",
+    "company": "CitiusTech",
+    "skills": [
+      "Azure",
+      "AWS",
+      "GCP",
+      "Terraform"
+    ],
+    "experienceYears": 5,
+    "employmentType": "Full-time",
+    "region": "International",
+    "country": "United States",
+    "location": "Princeton",
+    "workMode": "On-site",
+    "compensation": {
+      "disclosed": false,
+      "currency": null,
+      "payPeriod": null,
+      "rawMin": null,
+      "rawMax": null,
+      "annualMin": null,
+      "annualMax": null
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/4865180-cloud-engineer",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [],
+    "notes": "No salary disclosed on listing."
+  },
+  {
+    "id": "L-106",
+    "jobFamily": "Accounting",
+    "roleCategory": "Accountant",
+    "roleSlug": "accountant",
+    "title": "Accountant",
+    "seniority": "Not stated",
+    "company": "Resollect",
+    "skills": [
+      "GST",
+      "TDS",
+      "Zoho Books"
+    ],
+    "experienceYears": 1,
+    "employmentType": "Full-time",
+    "region": "India",
+    "country": "India",
+    "location": "Mumbai",
+    "workMode": "On-site",
+    "compensation": {
+      "disclosed": true,
+      "currency": "INR",
+      "payPeriod": null,
+      "rawMin": 30000,
+      "rawMax": 60000,
+      "annualMin": null,
+      "annualMax": null
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/4733663-accountant-clone",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [
+      "verify_pay_period"
+    ],
+    "notes": "Pay period not shown and figure looks sub-annual: verify on listing page."
+  },
+  {
+    "id": "L-107",
+    "jobFamily": "Accounting",
+    "roleCategory": "Accountant",
+    "roleSlug": "accountant",
+    "title": "Accountant (Tally Prime & GST) — On-Site Akola",
+    "seniority": "Not stated",
+    "company": "TGK Agro",
+    "skills": [
+      "Tally Prime",
+      "GST",
+      "Excel"
+    ],
+    "experienceYears": 1,
+    "employmentType": "Full-time",
+    "region": "India",
+    "country": "India",
+    "location": "Akola, Maharashtra",
+    "workMode": "On-site",
+    "compensation": {
+      "disclosed": true,
+      "currency": "INR",
+      "payPeriod": "Year",
+      "rawMin": 180000,
+      "rawMax": 300000,
+      "annualMin": 180000,
+      "annualMax": 300000
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/4890611-accountant-tally-prime-gst-on-site-akola",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [],
+    "notes": null
+  },
+  {
+    "id": "L-108",
+    "jobFamily": "Accounting",
+    "roleCategory": "Accountant",
+    "roleSlug": "accountant",
+    "title": "Senior Accountant",
+    "seniority": "Senior",
+    "company": "Ora Organic",
+    "skills": [
+      "Month-End Close",
+      "General Ledger"
+    ],
+    "experienceYears": 3,
+    "employmentType": "Full-time",
+    "region": "International",
+    "country": "United States",
+    "location": "Austin",
+    "workMode": "Remote",
+    "compensation": {
+      "disclosed": true,
+      "currency": "USD",
+      "payPeriod": "Year",
+      "rawMin": 85000,
+      "rawMax": 105000,
+      "annualMin": 85000,
+      "annualMax": 105000
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/5243539-wholesale-operations-sales-specialist-clone",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [],
+    "notes": null
+  },
+  {
+    "id": "L-109",
+    "jobFamily": "Accounting",
+    "roleCategory": "Accountant",
+    "roleSlug": "accountant",
+    "title": "Senior Accountant",
+    "seniority": "Senior",
+    "company": "Mirza",
+    "skills": [
+      "QuickBooks Online"
+    ],
+    "experienceYears": 3,
+    "employmentType": "Full-time",
+    "region": "International",
+    "country": "United States",
+    "location": "New York",
+    "workMode": "Remote",
+    "compensation": {
+      "disclosed": true,
+      "currency": "USD",
+      "payPeriod": "Year",
+      "rawMin": 85000,
+      "rawMax": 100000,
+      "annualMin": 85000,
+      "annualMax": 100000
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": "Stock options mentioned without percentage"
+    },
+    "sourceUrl": "https://wellfound.com/jobs/4903391-client-manager-clone",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [],
+    "notes": null
+  },
+  {
+    "id": "L-110",
+    "jobFamily": "Accounting",
+    "roleCategory": "Chartered Accountant / Finance Manager",
+    "roleSlug": "chartered-accountant-finance-manager",
+    "title": "Chartered Accountant (Finance & Compliance)",
+    "seniority": "Not stated",
+    "company": "Oddtables.com",
+    "skills": [
+      "GST",
+      "TDS",
+      "Tally",
+      "Zoho Books"
+    ],
+    "experienceYears": 2,
+    "employmentType": "Full-time",
+    "region": "India",
+    "country": "India",
+    "location": "Delhi",
+    "workMode": "Remote",
+    "compensation": {
+      "disclosed": true,
+      "currency": "INR",
+      "payPeriod": "Year",
+      "rawMin": 480000,
+      "rawMax": 600000,
+      "annualMin": 480000,
+      "annualMax": 600000
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/4903512-chartered-accountant-finance-compliance",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [],
+    "notes": null
+  },
+  {
+    "id": "L-111",
+    "jobFamily": "Accounting",
+    "roleCategory": "Chartered Accountant / Finance Manager",
+    "roleSlug": "chartered-accountant-finance-manager",
+    "title": "Chartered Accountant",
+    "seniority": "Not stated",
+    "company": "Gunpowder Innovations",
+    "skills": [
+      "GST",
+      "TDS",
+      "ROC",
+      "Zoho Books"
+    ],
+    "experienceYears": 2,
+    "employmentType": "Full-time",
+    "region": "India",
+    "country": "India",
+    "location": "Bangalore Urban",
+    "workMode": "On-site",
+    "compensation": {
+      "disclosed": true,
+      "currency": "INR",
+      "payPeriod": null,
+      "rawMin": 30000,
+      "rawMax": 100000,
+      "annualMin": null,
+      "annualMax": null
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/5126918-chartered-accountant",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [
+      "verify_pay_period"
+    ],
+    "notes": "Pay period not shown and figure looks sub-annual: verify on listing page."
+  },
+  {
+    "id": "L-112",
+    "jobFamily": "Accounting",
+    "roleCategory": "Chartered Accountant / Finance Manager",
+    "roleSlug": "chartered-accountant-finance-manager",
+    "title": "Finance & Accounts Manager",
+    "seniority": "Lead/Manager",
+    "company": "Famepilot",
+    "skills": [
+      "Zoho Books",
+      "GST",
+      "MIS Reporting"
+    ],
+    "experienceYears": 5,
+    "employmentType": "Full-time",
+    "region": "India",
+    "country": "India",
+    "location": "Gurugram",
+    "workMode": "On-site",
+    "compensation": {
+      "disclosed": false,
+      "currency": null,
+      "payPeriod": null,
+      "rawMin": null,
+      "rawMax": null,
+      "annualMin": null,
+      "annualMax": null
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/4895678-finance-accounts-manager",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [],
+    "notes": "No salary disclosed on listing."
+  },
+  {
+    "id": "L-113",
+    "jobFamily": "Accounting",
+    "roleCategory": "Chartered Accountant / Finance Manager",
+    "roleSlug": "chartered-accountant-finance-manager",
+    "title": "Finance Manager (Financial Control)",
+    "seniority": "Lead/Manager",
+    "company": "Revolut",
+    "skills": [
+      "US GAAP",
+      "Oracle NetSuite",
+      "CPA"
+    ],
+    "experienceYears": 5,
+    "employmentType": "Full-time",
+    "region": "International",
+    "country": "United States",
+    "location": "New York City",
+    "workMode": "On-site",
+    "compensation": {
+      "disclosed": true,
+      "currency": "USD",
+      "payPeriod": "Year",
+      "rawMin": 122000,
+      "rawMax": 144000,
+      "annualMin": 122000,
+      "annualMax": 144000
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/5126518-finance-manager-financial-control",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [],
+    "notes": null
+  },
+  {
+    "id": "L-114",
+    "jobFamily": "Accounting",
+    "roleCategory": "Financial Analyst",
+    "roleSlug": "financial-analyst",
+    "title": "Senior Financial Analyst",
+    "seniority": "Senior",
+    "company": "Zenefits",
+    "skills": [
+      "FP&A",
+      "US & India GAAP",
+      "Excel"
+    ],
+    "experienceYears": 5,
+    "employmentType": "Full-time",
+    "region": "India",
+    "country": "India",
+    "location": "Hyderabad",
+    "workMode": "On-site",
+    "compensation": {
+      "disclosed": false,
+      "currency": null,
+      "payPeriod": null,
+      "rawMin": null,
+      "rawMax": null,
+      "annualMin": null,
+      "annualMax": null
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/3021779-senior-financial-analyst",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [],
+    "notes": "No salary disclosed on listing."
+  },
+  {
+    "id": "L-115",
+    "jobFamily": "Accounting",
+    "roleCategory": "Financial Analyst",
+    "roleSlug": "financial-analyst",
+    "title": "Senior Financial Analyst, AWS Services FP&A",
+    "seniority": "Senior",
+    "company": "Amazon Web Services",
+    "skills": [
+      "FP&A",
+      "SaaS / IaaS"
+    ],
+    "experienceYears": null,
+    "employmentType": "Full-time",
+    "region": "International",
+    "country": "United States",
+    "location": "United States",
+    "workMode": "Not stated",
+    "compensation": {
+      "disclosed": true,
+      "currency": "USD",
+      "payPeriod": "Year",
+      "rawMin": 100000,
+      "rawMax": 140000,
+      "annualMin": 100000,
+      "annualMax": 140000
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/4865150-senior-financial-analyst-aws-services-fp-a",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [],
+    "notes": null
+  },
+  {
+    "id": "L-116",
+    "jobFamily": "Accounting",
+    "roleCategory": "Financial Analyst",
+    "roleSlug": "financial-analyst",
+    "title": "Senior Financial Analyst",
+    "seniority": "Senior",
+    "company": "Mecka.ai",
+    "skills": [],
+    "experienceYears": null,
+    "employmentType": "Full-time",
+    "region": "International",
+    "country": "Canada",
+    "location": "Toronto",
+    "workMode": "On-site",
+    "compensation": {
+      "disclosed": false,
+      "currency": null,
+      "payPeriod": null,
+      "rawMin": null,
+      "rawMax": null,
+      "annualMin": null,
+      "annualMax": null
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/5246045-senior-financial-analyst",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [],
+    "notes": "No salary disclosed on listing."
+  },
+  {
+    "id": "L-117",
+    "jobFamily": "Business",
+    "roleCategory": "Business Analyst",
+    "roleSlug": "business-analyst",
+    "title": "Business Analyst Intern",
+    "seniority": "Intern",
+    "company": "ServiceHive",
+    "skills": [
+      "Excel",
+      "SQL",
+      "Power BI",
+      "CRM"
+    ],
+    "experienceYears": 0,
+    "employmentType": "Internship",
+    "region": "India",
+    "country": "India",
+    "location": "India Gate",
+    "workMode": "Remote",
+    "compensation": {
+      "disclosed": true,
+      "currency": "INR",
+      "payPeriod": "Year",
+      "rawMin": 100000,
+      "rawMax": 150000,
+      "annualMin": 100000,
+      "annualMax": 150000
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/5135295-business-development-executive-clone",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [
+      "intern_pay_check"
+    ],
+    "notes": "Title says intern; listing shows annual-style stipend range."
+  },
+  {
+    "id": "L-118",
+    "jobFamily": "Business",
+    "roleCategory": "Business Analyst",
+    "roleSlug": "business-analyst",
+    "title": "Business Analyst",
+    "seniority": "Not stated",
+    "company": "GoPhygital.work",
+    "skills": [
+      "Agile",
+      "BRD",
+      "UAT",
+      "SDLC"
+    ],
+    "experienceYears": 3,
+    "employmentType": "Full-time",
+    "region": "India",
+    "country": "India",
+    "location": "Mumbai",
+    "workMode": "On-site",
+    "compensation": {
+      "disclosed": true,
+      "currency": "INR",
+      "payPeriod": "Year",
+      "rawMin": 450000,
+      "rawMax": 500000,
+      "annualMin": 450000,
+      "annualMax": 500000
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/5137316-business-analyst",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [],
+    "notes": null
+  },
+  {
+    "id": "L-119",
+    "jobFamily": "Business",
+    "roleCategory": "Business Analyst",
+    "roleSlug": "business-analyst",
+    "title": "Salesforce Revenue Cloud Business Analyst / Functional Consultant",
+    "seniority": "Senior",
+    "company": "GETONCRM SOLUTIONS",
+    "skills": [
+      "Salesforce CPQ",
+      "BRD",
+      "UAT"
+    ],
+    "experienceYears": 7,
+    "employmentType": "Full-time",
+    "region": "India",
+    "country": "India",
+    "location": "Ahmedabad",
+    "workMode": "Remote",
+    "compensation": {
+      "disclosed": true,
+      "currency": "INR",
+      "payPeriod": "Year",
+      "rawMin": 600000,
+      "rawMax": 1500000,
+      "annualMin": 600000,
+      "annualMax": 1500000
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/4361941-salesforce-revenue-cloud-business-analyst-functional-consultant",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [],
+    "notes": null
+  },
+  {
+    "id": "L-120",
+    "jobFamily": "Business",
+    "roleCategory": "Business Analyst",
+    "roleSlug": "business-analyst",
+    "title": "Business Analyst",
+    "seniority": "Not stated",
+    "company": "Infobell IT Solutions",
+    "skills": [
+      "Agile",
+      "Cloud"
+    ],
+    "experienceYears": 2,
+    "employmentType": "Full-time",
+    "region": "International",
+    "country": "United States",
+    "location": "Texas",
+    "workMode": "Remote",
+    "compensation": {
+      "disclosed": true,
+      "currency": "USD",
+      "payPeriod": "Year",
+      "rawMin": 90000,
+      "rawMax": 115000,
+      "annualMin": 90000,
+      "annualMax": 115000
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/5163436-business-analyst",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [],
+    "notes": null
+  },
+  {
+    "id": "L-121",
+    "jobFamily": "Business",
+    "roleCategory": "Business Development",
+    "roleSlug": "business-development",
+    "title": "BDE (Business Development Executive)",
+    "seniority": "Not stated",
+    "company": "Eklex solutions",
+    "skills": [
+      "B2B Sales",
+      "CRM",
+      "Lead Generation"
+    ],
+    "experienceYears": 1,
+    "employmentType": "Full-time",
+    "region": "India",
+    "country": "India",
+    "location": "India",
+    "workMode": "Remote",
+    "compensation": {
+      "disclosed": true,
+      "currency": "INR",
+      "payPeriod": "Year",
+      "rawMin": 100000,
+      "rawMax": 200000,
+      "annualMin": 100000,
+      "annualMax": 200000
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/4780413-bde-business-development-executive",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [],
+    "notes": null
+  },
+  {
+    "id": "L-122",
+    "jobFamily": "Business",
+    "roleCategory": "Business Development",
+    "roleSlug": "business-development",
+    "title": "Business Development - AI/ML Services",
+    "seniority": "Not stated",
+    "company": "Spotsure Biz",
+    "skills": [
+      "AI/ML Services",
+      "B2B Sales"
+    ],
+    "experienceYears": 1,
+    "employmentType": "Full-time",
+    "region": "India",
+    "country": "India",
+    "location": "New Delhi",
+    "workMode": "On-site",
+    "compensation": {
+      "disclosed": true,
+      "currency": "INR",
+      "payPeriod": null,
+      "rawMin": 25000,
+      "rawMax": 30000,
+      "annualMin": null,
+      "annualMax": null
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/5269086-business-development-ai-ml-services-clone",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [
+      "verify_pay_period"
+    ],
+    "notes": "Pay period not shown and figure looks sub-annual: verify on listing page."
+  },
+  {
+    "id": "L-123",
+    "jobFamily": "Business",
+    "roleCategory": "Business Development",
+    "roleSlug": "business-development",
+    "title": "Business Development Manager",
+    "seniority": "Lead/Manager",
+    "company": "VaniAgent.com",
+    "skills": [
+      "CRM",
+      "Sales Analytics"
+    ],
+    "experienceYears": 1,
+    "employmentType": "Full-time",
+    "region": "India",
+    "country": "India",
+    "location": "Bengaluru",
+    "workMode": "Remote",
+    "compensation": {
+      "disclosed": true,
+      "currency": "INR",
+      "payPeriod": "Year",
+      "rawMin": 200000,
+      "rawMax": 600000,
+      "annualMin": 200000,
+      "annualMax": 600000
+    },
+    "equity": {
+      "disclosed": true,
+      "minPercent": 0.1,
+      "maxPercent": 0.5,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/5137643-business-development-manager",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [],
+    "notes": null
+  },
+  {
+    "id": "L-124",
+    "jobFamily": "Business",
+    "roleCategory": "Business Development",
+    "roleSlug": "business-development",
+    "title": "Founding Business Development Manager (B2B SaaS / 3D Web Commerce)",
+    "seniority": "Lead/Manager",
+    "company": "VictorShell Technologies",
+    "skills": [
+      "B2B SaaS",
+      "Outbound Sales"
+    ],
+    "experienceYears": 0,
+    "employmentType": "Full-time",
+    "region": "India",
+    "country": "India",
+    "location": "Hyderabad",
+    "workMode": "Remote",
+    "compensation": {
+      "disclosed": true,
+      "currency": "INR",
+      "payPeriod": "Month",
+      "rawMin": 25000,
+      "rawMax": 45000,
+      "annualMin": 300000,
+      "annualMax": 540000
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/4895633-founding-business-development-manager-b2b-saas-3d-web-commerce",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [
+      "commission_based"
+    ],
+    "notes": "Base ₹25k–₹45k/month annualized + 15%–25% commission."
+  },
+  {
+    "id": "L-125",
+    "jobFamily": "Business",
+    "roleCategory": "Business Development",
+    "roleSlug": "business-development",
+    "title": "Business Development Manager",
+    "seniority": "Lead/Manager",
+    "company": "PSC Biotech",
+    "skills": [
+      "B2B Partnerships"
+    ],
+    "experienceYears": null,
+    "employmentType": "Full-time",
+    "region": "International",
+    "country": "United States",
+    "location": "Dallas",
+    "workMode": "On-site",
+    "compensation": {
+      "disclosed": true,
+      "currency": "USD",
+      "payPeriod": "Year",
+      "rawMin": 80000,
+      "rawMax": 110000,
+      "annualMin": 80000,
+      "annualMax": 110000
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/4967870-business-development-manager",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [],
+    "notes": null
+  },
+  {
+    "id": "L-126",
+    "jobFamily": "Business",
+    "roleCategory": "Business Operations",
+    "roleSlug": "business-operations",
+    "title": "Founder's Office - Business Operations (AI First)",
+    "seniority": "Not stated",
+    "company": "LearnTube.ai",
+    "skills": [
+      "Data Analysis",
+      "Business Strategy",
+      "Program Management"
+    ],
+    "experienceYears": 2,
+    "employmentType": "Full-time",
+    "region": "India",
+    "country": "India",
+    "location": "Mumbai",
+    "workMode": "Hybrid / Flexible",
+    "compensation": {
+      "disclosed": true,
+      "currency": "INR",
+      "payPeriod": "Year",
+      "rawMin": 1200000,
+      "rawMax": 2000000,
+      "annualMin": 1200000,
+      "annualMax": 2000000
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/4751404-founder-s-office-business-operations-ai-first",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [],
+    "notes": null
+  },
+  {
+    "id": "L-127",
+    "jobFamily": "Business",
+    "roleCategory": "Business Operations",
+    "roleSlug": "business-operations",
+    "title": "Business Operations and Finance Lead",
+    "seniority": "Lead/Manager",
+    "company": "Manufex",
+    "skills": [
+      "Financial Modeling",
+      "Operations",
+      "Compliance"
+    ],
+    "experienceYears": 5,
+    "employmentType": "Full-time",
+    "region": "India",
+    "country": "India",
+    "location": "Bengaluru",
+    "workMode": "On-site",
+    "compensation": {
+      "disclosed": true,
+      "currency": "INR",
+      "payPeriod": "Year",
+      "rawMin": 1800000,
+      "rawMax": 3200000,
+      "annualMin": 1800000,
+      "annualMax": 3200000
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": "Equity offered in addition (percentage not disclosed)"
+    },
+    "sourceUrl": "https://wellfound.com/jobs/5200080-business-operations-and-finance-lead",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [],
+    "notes": null
+  },
+  {
+    "id": "L-128",
+    "jobFamily": "Business",
+    "roleCategory": "Business Operations",
+    "roleSlug": "business-operations",
+    "title": "Business Operations Manager - Deposit Products",
+    "seniority": "Lead/Manager",
+    "company": "Rocket Money",
+    "skills": [
+      "Looker",
+      "KPI Tracking",
+      "Vendor Management"
+    ],
+    "experienceYears": 4,
+    "employmentType": "Full-time",
+    "region": "International",
+    "country": "United States",
+    "location": "Detroit",
+    "workMode": "Remote",
+    "compensation": {
+      "disclosed": true,
+      "currency": "USD",
+      "payPeriod": "Year",
+      "rawMin": 120000,
+      "rawMax": 160000,
+      "annualMin": 120000,
+      "annualMax": 160000
+    },
+    "equity": {
+      "disclosed": false,
+      "minPercent": null,
+      "maxPercent": null,
+      "notes": null
+    },
+    "sourceUrl": "https://wellfound.com/jobs/4881283-business-operations-manager-deposit-products",
+    "dateCollected": "11 Dec, 2026",
+    "dataQualityFlags": [],
+    "notes": null
   }
 ]

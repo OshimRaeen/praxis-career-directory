@@ -502,5 +502,572 @@
       "minPercent": 1.5,
       "maxPercent": 2
     }
+  },
+  {
+    "slug": "devops-engineer",
+    "jobFamily": "DevOps",
+    "roleCategory": "DevOps Engineer",
+    "totalListings": 5,
+    "remoteCount": 3,
+    "guidance": {
+      "isGeneralGuidance": true,
+      "responsibilities": [
+        "Build and automate CI/CD pipelines for reliable software delivery",
+        "provision and manage cloud infrastructure as code",
+        "monitor production uptime, security, and cloud costs."
+      ],
+      "coreSkills": [
+        "Linux",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "CI/CD (GitHub Actions / GitLab)",
+        "AWS or Azure"
+      ],
+      "nextRoles": [
+        "Senior DevOps Engineer",
+        "Platform Engineer",
+        "DevOps Architect"
+      ]
+    },
+    "observedSkills": [
+      "Terraform",
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Ansible",
+      "Azure",
+      "DevSecOps"
+    ],
+    "markets": {
+      "indiaInr": {
+        "currency": "INR",
+        "listingCount": 3,
+        "disclosedPayCount": 3,
+        "startingMin": 900000,
+        "avgMin": 1466667,
+        "avgMax": 2600000,
+        "ceilingMax": 3000000,
+        "lowSampleWarning": true
+      },
+      "globalUsd": {
+        "currency": "USD",
+        "listingCount": 1,
+        "disclosedPayCount": 1,
+        "startingMin": 150000,
+        "avgMin": 150000,
+        "avgMax": 200000,
+        "ceilingMax": 200000,
+        "lowSampleWarning": true
+      }
+    },
+    "equitySummary": {
+      "disclosedCount": 1,
+      "minPercent": 0.0,
+      "maxPercent": 0.5
+    }
+  },
+  {
+    "slug": "site-reliability-engineer-sre",
+    "jobFamily": "DevOps",
+    "roleCategory": "Site Reliability Engineer (SRE)",
+    "totalListings": 3,
+    "remoteCount": 1,
+    "guidance": {
+      "isGeneralGuidance": true,
+      "responsibilities": [
+        "Define and maintain service-level objectives (SLOs) and high availability",
+        "automate incident response, observability, and failover systems",
+        "reduce operational toil across production services."
+      ],
+      "coreSkills": [
+        "Linux systems",
+        "Observability (Prometheus/Grafana)",
+        "Terraform",
+        "Scripting (Python/Go)",
+        "Incident management"
+      ],
+      "nextRoles": [
+        "Senior SRE",
+        "Staff Infrastructure Engineer",
+        "Engineering Manager (Reliability)"
+      ]
+    },
+    "observedSkills": [
+      "AWS",
+      "GitHub Actions",
+      "Jenkins",
+      "PostgreSQL",
+      "Terraform"
+    ],
+    "markets": {
+      "indiaInr": {
+        "currency": "INR",
+        "listingCount": 1,
+        "disclosedPayCount": 1,
+        "startingMin": 2500000,
+        "avgMin": 2500000,
+        "avgMax": 3000000,
+        "ceilingMax": 3000000,
+        "lowSampleWarning": true
+      },
+      "globalUsd": {
+        "currency": "USD",
+        "listingCount": 2,
+        "disclosedPayCount": 2,
+        "startingMin": 70000,
+        "avgMin": 115000,
+        "avgMax": 165000,
+        "ceilingMax": 200000,
+        "lowSampleWarning": true
+      }
+    },
+    "equitySummary": {
+      "disclosedCount": 0,
+      "minPercent": null,
+      "maxPercent": null
+    }
+  },
+  {
+    "slug": "cloud-engineer",
+    "jobFamily": "DevOps",
+    "roleCategory": "Cloud Engineer",
+    "totalListings": 2,
+    "remoteCount": 1,
+    "guidance": {
+      "isGeneralGuidance": true,
+      "responsibilities": [
+        "Design, migrate, and operate secure cloud environments across AWS, Azure, or GCP",
+        "manage cloud networking, IAM security, and disaster recovery",
+        "optimize cloud resource usage and FinOps spend."
+      ],
+      "coreSkills": [
+        "AWS / Azure / GCP",
+        "Cloud networking & IAM",
+        "Terraform / Bicep",
+        "Scripting (Bash/PowerShell)",
+        "Security governance"
+      ],
+      "nextRoles": [
+        "Senior Cloud Engineer",
+        "Cloud Solutions Architect",
+        "Platform Lead"
+      ]
+    },
+    "observedSkills": [
+      "Azure",
+      "Terraform",
+      "AWS",
+      "GCP",
+      "PowerShell"
+    ],
+    "markets": {
+      "indiaInr": {
+        "currency": "INR",
+        "listingCount": 1,
+        "disclosedPayCount": 1,
+        "startingMin": 500000,
+        "avgMin": 500000,
+        "avgMax": 1200000,
+        "ceilingMax": 1200000,
+        "lowSampleWarning": true
+      },
+      "globalUsd": {
+        "currency": "USD",
+        "listingCount": 0,
+        "disclosedPayCount": 0,
+        "startingMin": null,
+        "avgMin": null,
+        "avgMax": null,
+        "ceilingMax": null,
+        "lowSampleWarning": true
+      }
+    },
+    "equitySummary": {
+      "disclosedCount": 1,
+      "minPercent": 1.0,
+      "maxPercent": 2.0
+    }
+  },
+  {
+    "slug": "accountant",
+    "jobFamily": "Accounting",
+    "roleCategory": "Accountant",
+    "totalListings": 4,
+    "remoteCount": 2,
+    "guidance": {
+      "isGeneralGuidance": true,
+      "responsibilities": [
+        "Maintain daily bookkeeping, general ledger entries, and bank reconciliations",
+        "handle accounts payable/receivable and month-end closes",
+        "support statutory tax filings (GST, TDS, or local sales/income tax)."
+      ],
+      "coreSkills": [
+        "Bookkeeping & general ledger",
+        "GST / TDS or GAAP basics",
+        "Zoho Books / Tally / QuickBooks",
+        "Excel",
+        "Reconciliations"
+      ],
+      "nextRoles": [
+        "Senior Accountant",
+        "Accounting Manager",
+        "Financial Controller"
+      ]
+    },
+    "observedSkills": [
+      "GST",
+      "Excel",
+      "General Ledger",
+      "Month-End Close",
+      "QuickBooks Online",
+      "TDS",
+      "Tally Prime",
+      "Zoho Books"
+    ],
+    "markets": {
+      "indiaInr": {
+        "currency": "INR",
+        "listingCount": 2,
+        "disclosedPayCount": 1,
+        "startingMin": 180000,
+        "avgMin": 180000,
+        "avgMax": 300000,
+        "ceilingMax": 300000,
+        "lowSampleWarning": true
+      },
+      "globalUsd": {
+        "currency": "USD",
+        "listingCount": 2,
+        "disclosedPayCount": 2,
+        "startingMin": 85000,
+        "avgMin": 85000,
+        "avgMax": 102500,
+        "ceilingMax": 105000,
+        "lowSampleWarning": true
+      }
+    },
+    "equitySummary": {
+      "disclosedCount": 0,
+      "minPercent": null,
+      "maxPercent": null
+    }
+  },
+  {
+    "slug": "chartered-accountant-finance-manager",
+    "jobFamily": "Accounting",
+    "roleCategory": "Chartered Accountant / Finance Manager",
+    "totalListings": 4,
+    "remoteCount": 1,
+    "guidance": {
+      "isGeneralGuidance": true,
+      "responsibilities": [
+        "Own end-to-end financial reporting, monthly closes, and statutory audits",
+        "manage tax compliance, regulatory filings, and internal controls",
+        "prepare MIS reports, cash-flow forecasts, and founder budgets."
+      ],
+      "coreSkills": [
+        "CA / CPA or MBA Finance",
+        "Taxation & statutory compliance",
+        "Financial reporting & MIS",
+        "NetSuite / Zoho Books",
+        "Audit coordination"
+      ],
+      "nextRoles": [
+        "Financial Controller",
+        "VP of Finance",
+        "Chief Financial Officer (CFO)"
+      ]
+    },
+    "observedSkills": [
+      "GST",
+      "Zoho Books",
+      "TDS",
+      "CPA",
+      "MIS Reporting",
+      "Oracle NetSuite",
+      "ROC",
+      "Tally"
+    ],
+    "markets": {
+      "indiaInr": {
+        "currency": "INR",
+        "listingCount": 2,
+        "disclosedPayCount": 1,
+        "startingMin": 480000,
+        "avgMin": 480000,
+        "avgMax": 600000,
+        "ceilingMax": 600000,
+        "lowSampleWarning": true
+      },
+      "globalUsd": {
+        "currency": "USD",
+        "listingCount": 1,
+        "disclosedPayCount": 1,
+        "startingMin": 122000,
+        "avgMin": 122000,
+        "avgMax": 144000,
+        "ceilingMax": 144000,
+        "lowSampleWarning": true
+      }
+    },
+    "equitySummary": {
+      "disclosedCount": 0,
+      "minPercent": null,
+      "maxPercent": null
+    }
+  },
+  {
+    "slug": "financial-analyst",
+    "jobFamily": "Accounting",
+    "roleCategory": "Financial Analyst",
+    "totalListings": 3,
+    "remoteCount": 0,
+    "guidance": {
+      "isGeneralGuidance": true,
+      "responsibilities": [
+        "Build financial models, budgets, and rolling revenue/cost forecasts (FP&A)",
+        "analyze variance between planned and actual business performance",
+        "prepare executive dashboards and unit-economics reports for leadership."
+      ],
+      "coreSkills": [
+        "Financial modeling",
+        "FP&A & budgeting",
+        "Advanced Excel",
+        "GAAP fundamentals",
+        "Data presentation"
+      ],
+      "nextRoles": [
+        "Senior Financial Analyst",
+        "FP&A Manager",
+        "Finance Director"
+      ]
+    },
+    "observedSkills": [
+      "FP&A",
+      "Excel",
+      "SaaS / IaaS",
+      "US & India GAAP"
+    ],
+    "markets": {
+      "indiaInr": {
+        "currency": "INR",
+        "listingCount": 0,
+        "disclosedPayCount": 0,
+        "startingMin": null,
+        "avgMin": null,
+        "avgMax": null,
+        "ceilingMax": null,
+        "lowSampleWarning": true
+      },
+      "globalUsd": {
+        "currency": "USD",
+        "listingCount": 1,
+        "disclosedPayCount": 1,
+        "startingMin": 100000,
+        "avgMin": 100000,
+        "avgMax": 140000,
+        "ceilingMax": 140000,
+        "lowSampleWarning": true
+      }
+    },
+    "equitySummary": {
+      "disclosedCount": 0,
+      "minPercent": null,
+      "maxPercent": null
+    }
+  },
+  {
+    "slug": "business-analyst",
+    "jobFamily": "Business",
+    "roleCategory": "Business Analyst",
+    "totalListings": 4,
+    "remoteCount": 3,
+    "guidance": {
+      "isGeneralGuidance": true,
+      "responsibilities": [
+        "Gather and translate stakeholder needs into BRDs, FRDs, and user stories",
+        "analyze operational and product datasets to uncover process gaps",
+        "coordinate UAT testing and delivery across business and engineering teams."
+      ],
+      "coreSkills": [
+        "Requirements documentation (BRD/PRD)",
+        "SQL & Excel",
+        "BI tools (Power BI / Tableau)",
+        "Agile / SDLC",
+        "Stakeholder communication"
+      ],
+      "nextRoles": [
+        "Senior Business Analyst",
+        "Product Manager",
+        "Lead Business Systems Analyst"
+      ]
+    },
+    "observedSkills": [
+      "Agile",
+      "BRD",
+      "UAT",
+      "CRM",
+      "Cloud",
+      "Excel",
+      "Power BI",
+      "SDLC"
+    ],
+    "markets": {
+      "indiaInr": {
+        "currency": "INR",
+        "listingCount": 3,
+        "disclosedPayCount": 3,
+        "startingMin": 100000,
+        "avgMin": 383333,
+        "avgMax": 716667,
+        "ceilingMax": 1500000,
+        "lowSampleWarning": true
+      },
+      "globalUsd": {
+        "currency": "USD",
+        "listingCount": 1,
+        "disclosedPayCount": 1,
+        "startingMin": 90000,
+        "avgMin": 90000,
+        "avgMax": 115000,
+        "ceilingMax": 115000,
+        "lowSampleWarning": true
+      }
+    },
+    "equitySummary": {
+      "disclosedCount": 0,
+      "minPercent": null,
+      "maxPercent": null
+    }
+  },
+  {
+    "slug": "business-development",
+    "jobFamily": "Business",
+    "roleCategory": "Business Development",
+    "totalListings": 5,
+    "remoteCount": 3,
+    "guidance": {
+      "isGeneralGuidance": true,
+      "responsibilities": [
+        "Identify, prospect, and qualify new B2B clients and strategic partners",
+        "manage outbound pipelines, discovery calls, and tailored proposals",
+        "track conversions in CRM and close revenue-generating deals."
+      ],
+      "coreSkills": [
+        "Outbound prospecting",
+        "B2B consultative selling",
+        "CRM pipeline management",
+        "Negotiation",
+        "Client relationship management"
+      ],
+      "nextRoles": [
+        "Business Development Manager",
+        "Account Executive",
+        "Head of Partnerships / Growth"
+      ]
+    },
+    "observedSkills": [
+      "B2B Sales",
+      "CRM",
+      "AI/ML Services",
+      "B2B Partnerships",
+      "B2B SaaS",
+      "Lead Generation",
+      "Outbound Sales",
+      "Sales Analytics"
+    ],
+    "markets": {
+      "indiaInr": {
+        "currency": "INR",
+        "listingCount": 4,
+        "disclosedPayCount": 3,
+        "startingMin": 100000,
+        "avgMin": 200000,
+        "avgMax": 446667,
+        "ceilingMax": 600000,
+        "lowSampleWarning": true
+      },
+      "globalUsd": {
+        "currency": "USD",
+        "listingCount": 1,
+        "disclosedPayCount": 1,
+        "startingMin": 80000,
+        "avgMin": 80000,
+        "avgMax": 110000,
+        "ceilingMax": 110000,
+        "lowSampleWarning": true
+      }
+    },
+    "equitySummary": {
+      "disclosedCount": 1,
+      "minPercent": 0.1,
+      "maxPercent": 0.5
+    }
+  },
+  {
+    "slug": "business-operations",
+    "jobFamily": "Business",
+    "roleCategory": "Business Operations",
+    "totalListings": 3,
+    "remoteCount": 1,
+    "guidance": {
+      "isGeneralGuidance": true,
+      "responsibilities": [
+        "Design SOPs, KPI trackers, and cross-functional operating cadences",
+        "manage vendor/partner execution, billing reconciliations, and commercial workflows",
+        "partner with founders and leadership to scale new business verticals."
+      ],
+      "coreSkills": [
+        "Process design & SOPs",
+        "Data analysis & dashboards",
+        "Program management",
+        "Cross-functional execution",
+        "Commercial operations"
+      ],
+      "nextRoles": [
+        "Senior BizOps Manager",
+        "Chief of Staff",
+        "Head of Operations"
+      ]
+    },
+    "observedSkills": [
+      "Business Strategy",
+      "Compliance",
+      "Data Analysis",
+      "Financial Modeling",
+      "KPI Tracking",
+      "Looker",
+      "Operations",
+      "Program Management"
+    ],
+    "markets": {
+      "indiaInr": {
+        "currency": "INR",
+        "listingCount": 2,
+        "disclosedPayCount": 2,
+        "startingMin": 1200000,
+        "avgMin": 1500000,
+        "avgMax": 2600000,
+        "ceilingMax": 3200000,
+        "lowSampleWarning": true
+      },
+      "globalUsd": {
+        "currency": "USD",
+        "listingCount": 1,
+        "disclosedPayCount": 1,
+        "startingMin": 120000,
+        "avgMin": 120000,
+        "avgMax": 160000,
+        "ceilingMax": 160000,
+        "lowSampleWarning": true
+      }
+    },
+    "equitySummary": {
+      "disclosedCount": 0,
+      "minPercent": null,
+      "maxPercent": null
+    }
   }
 ]
