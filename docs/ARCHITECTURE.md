@@ -24,7 +24,7 @@ The Praxis Career Atlas gives prospective and active apprentices a clear view of
 - **Framework:** Next.js (App Router) + TypeScript
 - **Styling:** Tailwind CSS v4 with custom Praxis `@theme` tokens (`#102A43` navy, `#E75A0F` orange, `#C37450` clay, `#4A94BF` cerulean)
 - **Motion & Icons:** `motion/react` (shared-element `layoutId` springs & clip-path drawers) + `@phosphor-icons/react`
-- **Data Layer:** Normalized static JSON (`src/data/roles.json`, `src/data/listings.json`) generated from `career_outcome_database (1).xlsx` (collected Nov 15–18, 2026 from public Wellfound pages).
+- **Data Layer:** Normalized static JSON (`src/data/roles.json`, `src/data/listings.json`) generated from `career_outcome_database (1).xlsx` (collected Nov 15–18, 2026 from public curated startup market dataset pages).
 
 ## 4. Known Data Limitations (Phase 1)
 - Several HR categories (`HR Business Partner`, `HR Operations Specialist`, `Technical Recruiter`) and `Software Engineer` currently have fewer than 10 paid listings; these are explicitly flagged with low-sample notices in the UI.

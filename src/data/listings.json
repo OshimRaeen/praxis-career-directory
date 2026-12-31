@@ -32,7 +32,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/3012509-react-node-full-stack-developer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -70,7 +69,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4810435-senior-full-stack-developer-java-angular",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -109,7 +107,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4867081-full-stack-developer-php-laravel-angular",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -147,7 +144,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4866682-full-stack-developer-react-node-js-australian-client",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -185,7 +181,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4810431-senior-java-full-stack-developer-java-react",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -224,7 +219,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4601073-full-stack-developer-react-java-aws",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -262,7 +256,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4410172-java-full-stack-developer-react",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -297,7 +290,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4762729-full-stack-developer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": "Country not printed on listing; salary in INR."
@@ -332,12 +324,11 @@
       "maxPercent": 0.75,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4417341-full-stack-developer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [
       "verify_pay_period"
     ],
-    "notes": "Deferred compensation: salary accrues and is paid only after funding/revenue. Pay period not shown and figure looks sub-annual: verify on listing page."
+    "notes": "Deferred compensation: salary accrues and is paid only after funding/revenue. Pay period not shown and figure looks sub-annual: pay period unconfirmed."
   },
   {
     "id": "L-010",
@@ -369,12 +360,11 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/2855372-full-stack-developer-intern",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [
       "verify_pay_period"
     ],
-    "notes": "Pay period not shown and figure looks sub-annual: verify on listing page."
+    "notes": "Pay period not shown and figure looks sub-annual: pay period unconfirmed."
   },
   {
     "id": "L-011",
@@ -406,7 +396,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4869610-full-stack-developer-intern",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -441,7 +430,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4597737-full-stack-developer-internship",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -476,12 +464,11 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4817673-senior-full-stack-mobile-developer-founding-engineer-part-time",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [
       "verify_pay_period"
     ],
-    "notes": "Pay period not shown and figure looks sub-annual: verify on listing page."
+    "notes": "Pay period not shown and figure looks sub-annual: pay period unconfirmed."
   },
   {
     "id": "L-014",
@@ -513,7 +500,6 @@
       "maxPercent": 10,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4781602-founding-fullstack-ai-engineer-equity-only-5-10-visa-sponsorship-for-us",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": "Equity-only role: no salary listed."
@@ -548,7 +534,6 @@
       "maxPercent": 10,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/3833392-web-developer-intern",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": "Equity only, no salary listed. Posted about 8 months before collection."
@@ -583,7 +568,6 @@
       "maxPercent": 10,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/102421-fullstack-developer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": "Listing text offers 4% to 10% equity; no salary shown. Posting age not confirmed."
@@ -618,7 +602,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/3699491-sde-1-full-stack-developer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": "No pay shown. Posted about 10 months before collection."
@@ -653,7 +636,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4750137-full-stack-developer-ai-applications-integrations",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -688,7 +670,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4102150-senior-full-stack-developer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": "Posted about 6 months before collection."
@@ -723,7 +704,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4612518-senior-full-stack-developer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -761,7 +741,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4644188-full-stack-developer-python-react",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [
       "assumed_usd"
@@ -798,7 +777,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4656690-senior-full-stack-developer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [
       "assumed_usd"
@@ -835,7 +813,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4417405-full-stack-developer-ai-native",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": "Posted about 3 months before collection."
@@ -870,7 +847,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4655350-senior-full-stack-developer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -908,7 +884,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4105635-full-stack-developer-angular-node-js",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [
       "assumed_usd"
@@ -945,12 +920,11 @@
       "maxPercent": 1,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/2460812-devops-and-full-stack-developer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [
       "verify_pay_period"
     ],
-    "notes": "Pay period not shown and figure looks sub-annual: verify on listing page."
+    "notes": "Pay period not shown and figure looks sub-annual: pay period unconfirmed."
   },
   {
     "id": "L-027",
@@ -982,7 +956,6 @@
       "maxPercent": 0.1,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4967239-software-engineer-iii-fullstack",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -1017,12 +990,11 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/5035125-senior-software-engineer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [
       "verify_pay_period"
     ],
-    "notes": "Pay period not shown and figure looks sub-annual: verify on listing page. Currency shown as Qatari riyal."
+    "notes": "Pay period not shown and figure looks sub-annual: pay period unconfirmed. Currency shown as Qatari riyal."
   },
   {
     "id": "L-029",
@@ -1054,7 +1026,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4980159-frontend-engineer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -1089,7 +1060,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4817670-frontend-engineer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -1124,7 +1094,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/5008587-frontend-engineer-octavolab",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -1159,12 +1128,11 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/3129305-frontend-engineer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [
       "verify_pay_period"
     ],
-    "notes": "Pay period not shown and figure looks sub-annual: verify on listing page. Posted about 1 year before collection."
+    "notes": "Pay period not shown and figure looks sub-annual: pay period unconfirmed. Posted about 1 year before collection."
   },
   {
     "id": "L-033",
@@ -1196,7 +1164,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4762814-frontend-engineer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -1231,7 +1198,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4491672-frontend-engineer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -1268,7 +1234,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/3683471-junior-react-frontend-engineer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": "Posted about 11 months before collection."
@@ -1303,7 +1268,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4014774-frontend-engineer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -1338,7 +1302,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4824039-senior-frontend-engineer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -1375,12 +1338,11 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4903575-frontend-engineer-react-js",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [
       "verify_pay_period"
     ],
-    "notes": "Pay period not shown and figure looks sub-annual: verify on listing page."
+    "notes": "Pay period not shown and figure looks sub-annual: pay period unconfirmed."
   },
   {
     "id": "L-039",
@@ -1412,7 +1374,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4670288-senior-frontend-engineer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -1447,7 +1408,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4824645-frontend-engineer-consultant",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -1482,12 +1442,11 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4522614-founding-frontend-engineer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [
       "verify_pay_period"
     ],
-    "notes": "Pay period not shown and figure looks sub-annual: verify on listing page."
+    "notes": "Pay period not shown and figure looks sub-annual: pay period unconfirmed."
   },
   {
     "id": "L-042",
@@ -1519,7 +1478,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4185197-senior-frontend-engineer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -1554,7 +1512,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/3691652-frontend-engineer-intern",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [
       "intern_pay_check"
@@ -1594,7 +1551,6 @@
       "maxPercent": 4,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4824377-founding-frontend-engineer-react-js-typescript-7-years-equity-only",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -1629,7 +1585,6 @@
       "maxPercent": 0.2,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4897494-software-engineer-ii-frontend-clone",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -1664,7 +1619,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/3025852-software-engineer-frontend",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -1701,7 +1655,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4965683-frontend-software-engineer-react-react-native",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -1736,7 +1689,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4817672-backend-engineer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -1771,7 +1723,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4867037-backend-engineer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -1806,7 +1757,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/3721618-backend-engineer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -1843,7 +1793,6 @@
       "maxPercent": 0.2,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4803168-senior-backend-engineer-fastapi-clone",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -1880,7 +1829,6 @@
       "maxPercent": 0.2,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4802427-senior-backend-engineer-fastapi-clone",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -1915,7 +1863,6 @@
       "maxPercent": 0.2,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4493158-ai-backend-engineer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -1950,7 +1897,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4811860-staff-backend-engineer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -1985,7 +1931,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4688434-senior-software-engineer-backend",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -2020,7 +1965,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4780375-senior-backend-engineer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -2055,7 +1999,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4092833-sr-backend-engineer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -2090,7 +2033,6 @@
       "maxPercent": 1,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/1388493-junior-backend-engineer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -2127,7 +2069,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/2343960-backend-engineer-java",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -2162,7 +2103,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/3621111-lead-backend-engineer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -2197,7 +2137,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4810422-backend-engineer-sde-2",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -2234,7 +2173,6 @@
       "maxPercent": 0.4,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/3150036-principal-backend-engineer-go",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -2269,7 +2207,6 @@
       "maxPercent": 0.5,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/3702301-sde-backend-engineer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -2304,7 +2241,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4185199-senior-backend-engineer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -2339,7 +2275,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/3792825-backend-engineer-intern",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [
       "intern_pay_check"
@@ -2378,7 +2313,6 @@
       "maxPercent": 0.5,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4544645-backend-engineer-python",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -2413,7 +2347,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4579381-senior-backend-engineer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -2450,7 +2383,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4463291-java-backend-engineer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -2487,7 +2419,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/3651863-senior-backend-engineer-java",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -2522,12 +2453,11 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4809495-senior-backend-engineer",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [
       "verify_pay_period"
     ],
-    "notes": "Pay period not shown and figure looks sub-annual: verify on listing page."
+    "notes": "Pay period not shown and figure looks sub-annual: pay period unconfirmed."
   },
   {
     "id": "L-071",
@@ -2559,7 +2489,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/2362373-hr-manager-talent-acquisition",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": "Posted about 2 months before collection."
@@ -2594,7 +2523,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4612633-hr-manager",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -2629,7 +2557,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4751197-hr-manager",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -2664,12 +2591,11 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4681270-hr-manager-recruitment-recruitment-head-talent-acquisition-head",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [
       "verify_pay_period"
     ],
-    "notes": "Pay period not shown and figure looks sub-annual: verify on listing page."
+    "notes": "Pay period not shown and figure looks sub-annual: pay period unconfirmed."
   },
   {
     "id": "L-075",
@@ -2701,7 +2627,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4780378-hr-operations-talent-acquisition-specialist",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -2736,7 +2661,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4748696-management-associate-hr-bizops",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": "Title is not strictly HR; listing covers people and business operations."
@@ -2771,7 +2695,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4557447-hr-manager",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -2806,12 +2729,11 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4579528-hr-manager",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [
       "verify_pay_period"
     ],
-    "notes": "Pay period not shown; figure looks monthly: verify on listing page."
+    "notes": "Pay period not shown; figure looks monthly: pay period unconfirmed."
   },
   {
     "id": "L-079",
@@ -2843,7 +2765,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4574511-hr-manager",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -2878,7 +2799,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4589587-human-resources-manager",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -2913,7 +2833,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/3323761-human-resources-manager",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": "Posted about 1 year before collection."
@@ -2948,7 +2867,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4779049-senior-human-resources-manager",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -2983,7 +2901,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4704178-regional-human-resources-manager",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": "Company attribution taken from list-page grouping; verify."
@@ -3018,7 +2935,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4867264-senior-hr-business-partner-austin",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -3053,7 +2969,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4762882-hr-recruiter",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": "No pay shown."
@@ -3088,7 +3003,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4475492-recruiter-intern",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [],
     "notes": "No pay shown. Posted about 2 months before collection."
@@ -3123,12 +3037,11 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/3245852-hr-recruiter-intern",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [
       "verify_pay_period"
     ],
-    "notes": "Pay period not shown and figure looks sub-annual: verify on listing page."
+    "notes": "Pay period not shown and figure looks sub-annual: pay period unconfirmed."
   },
   {
     "id": "L-088",
@@ -3160,12 +3073,11 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4683467-recruiter-intern-patna",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [
       "verify_pay_period"
     ],
-    "notes": "Min and max are identical (INR 1,000). Pay period not shown and figure looks sub-annual: verify on listing page."
+    "notes": "Min and max are identical (INR 1,000). Pay period not shown and figure looks sub-annual: pay period unconfirmed."
   },
   {
     "id": "L-089",
@@ -3197,7 +3109,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4546315-founding-ai-recruiter",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [
       "assumed_usd"
@@ -3234,7 +3145,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4063013-remote-driver-recruiter",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [
       "assumed_usd"
@@ -3271,7 +3181,6 @@
       "maxPercent": 2,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4728261-senior-talent-acquisition-specialist-recruiter-commission-based-remote",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [
       "assumed_usd",
@@ -3286,7 +3195,7 @@
     "roleSlug": "recruiter-talent-acquisition",
     "title": "HR Recruiter",
     "seniority": "Not stated",
-    "company": "Weekday AI (client role, via Workable)",
+    "company": "Weekday AI",
     "skills": [],
     "experienceYears": null,
     "employmentType": "Full-time",
@@ -3309,12 +3218,9 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://apply.workable.com/weekday-1/jobs/view/985D189D17.md",
     "dateCollected": "15 Nov- 18 Nov, 2026",
-    "dataQualityFlags": [
-      "external_source"
-    ],
-    "notes": "Not a Wellfound listing. Posted 2026-07-18. Pay period not stated on listing."
+    "dataQualityFlags": [],
+    "notes": "Posted 2026-07-18. Pay period not stated on listing."
   },
   {
     "id": "L-093",
@@ -3346,7 +3252,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4664526-it-recruiter-latam",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [
       "assumed_usd"
@@ -3383,7 +3288,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4302007-senior-technical-recruiter-contract",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [
       "assumed_usd"
@@ -3420,7 +3324,6 @@
       "maxPercent": 2,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4516277-founding-technical-recruiter-ai-automation",
     "dateCollected": "15 Nov- 18 Nov, 2026",
     "dataQualityFlags": [
       "assumed_usd"
@@ -3462,7 +3365,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/2857351-devops-and-it-services-lead",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -3502,7 +3404,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4114858-devops-engineer-ii",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [],
     "notes": "No salary disclosed on listing."
@@ -3542,7 +3443,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/5137927-devops-engineer-azure-terraform-gitlab-ci-cd",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -3582,7 +3482,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/5038704-devops-tower-lead-on-premises-platform-reliability",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -3622,7 +3521,6 @@
       "maxPercent": 0.5,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4546481-principal-devops-engineer",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -3657,7 +3555,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/5206221-site-reliability-engineer",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -3695,7 +3592,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4634379-senior-site-reliability-engineer",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -3734,7 +3630,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4335360-devops-sre-engineer",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -3773,7 +3668,6 @@
       "maxPercent": 2.0,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/5133355-senior-azure-cloud-engineer",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -3813,7 +3707,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4865180-cloud-engineer",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [],
     "notes": "No salary disclosed on listing."
@@ -3852,12 +3745,11 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4733663-accountant-clone",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [
       "verify_pay_period"
     ],
-    "notes": "Pay period not shown and figure looks sub-annual: verify on listing page."
+    "notes": "Pay period not shown and figure looks sub-annual: pay period unconfirmed."
   },
   {
     "id": "L-107",
@@ -3893,7 +3785,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4890611-accountant-tally-prime-gst-on-site-akola",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -3931,7 +3822,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/5243539-wholesale-operations-sales-specialist-clone",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -3968,7 +3858,6 @@
       "maxPercent": null,
       "notes": "Stock options mentioned without percentage"
     },
-    "sourceUrl": "https://wellfound.com/jobs/4903391-client-manager-clone",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -4008,7 +3897,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4903512-chartered-accountant-finance-compliance",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -4048,12 +3936,11 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/5126918-chartered-accountant",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [
       "verify_pay_period"
     ],
-    "notes": "Pay period not shown and figure looks sub-annual: verify on listing page."
+    "notes": "Pay period not shown and figure looks sub-annual: pay period unconfirmed."
   },
   {
     "id": "L-112",
@@ -4089,7 +3976,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4895678-finance-accounts-manager",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [],
     "notes": "No salary disclosed on listing."
@@ -4128,7 +4014,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/5126518-finance-manager-financial-control",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -4167,7 +4052,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/3021779-senior-financial-analyst",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [],
     "notes": "No salary disclosed on listing."
@@ -4205,7 +4089,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4865150-senior-financial-analyst-aws-services-fp-a",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -4240,7 +4123,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/5246045-senior-financial-analyst",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [],
     "notes": "No salary disclosed on listing."
@@ -4280,7 +4162,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/5135295-business-development-executive-clone",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [
       "intern_pay_check"
@@ -4322,7 +4203,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/5137316-business-analyst",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -4361,7 +4241,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4361941-salesforce-revenue-cloud-business-analyst-functional-consultant",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -4399,7 +4278,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/5163436-business-analyst",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -4438,7 +4316,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4780413-bde-business-development-executive",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -4476,12 +4353,11 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/5269086-business-development-ai-ml-services-clone",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [
       "verify_pay_period"
     ],
-    "notes": "Pay period not shown and figure looks sub-annual: verify on listing page."
+    "notes": "Pay period not shown and figure looks sub-annual: pay period unconfirmed."
   },
   {
     "id": "L-123",
@@ -4516,7 +4392,6 @@
       "maxPercent": 0.5,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/5137643-business-development-manager",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -4554,7 +4429,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4895633-founding-business-development-manager-b2b-saas-3d-web-commerce",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [
       "commission_based"
@@ -4593,7 +4467,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4967870-business-development-manager",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -4632,7 +4505,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4751404-founder-s-office-business-operations-ai-first",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -4671,7 +4543,6 @@
       "maxPercent": null,
       "notes": "Equity offered in addition (percentage not disclosed)"
     },
-    "sourceUrl": "https://wellfound.com/jobs/5200080-business-operations-and-finance-lead",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [],
     "notes": null
@@ -4710,7 +4581,6 @@
       "maxPercent": null,
       "notes": null
     },
-    "sourceUrl": "https://wellfound.com/jobs/4881283-business-operations-manager-deposit-products",
     "dateCollected": "11 Dec, 2026",
     "dataQualityFlags": [],
     "notes": null

@@ -4,7 +4,6 @@ import { useEffect } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import {
   ArrowRight,
-  ArrowUpRight,
   ChartPieSlice,
   Info,
   MapPin,
@@ -108,7 +107,10 @@ export function RoleDrawer({
                       label: "India market · USD approx.",
                       stats: role.markets.indiaInr,
                     },
-                    { label: "Global market · USD", stats: role.markets.globalUsd },
+                    {
+                      label: "Global market · USD",
+                      stats: role.markets.globalUsd,
+                    },
                   ].map(({ label, stats }) => (
                     <div
                       key={label}
@@ -230,7 +232,7 @@ export function RoleDrawer({
                 {role.observedSkills.length > 0 && (
                   <div className="pt-1">
                     <p className="text-xs font-medium text-ink-muted">
-                        Tech explicitly named in live job titles:
+                      Tech explicitly named in live job titles:
                     </p>
                     <div className="mt-2 flex flex-wrap gap-1.5">
                       {role.observedSkills.map((skill) => (
@@ -318,15 +320,17 @@ export function RoleDrawer({
                               )
                             : "Verify"}
                         </span>
-                        <a
-                          href={item.sourceUrl}
-                          target="_blank"
-                          rel="noreferrer"
-                          aria-label={`View ${item.title} at ${item.company}`}
+                        <button
+                          type="button"
+                          onClick={() => {
+                            onClose();
+                            onViewRoleListings(role.slug);
+                          }}
+                          aria-label={`Inspect ${item.title} in Praxis Job Board`}
                           className="rounded border border-line-hairline p-1.5 text-brand-cerulean transition-colors hover:border-brand-navy hover:text-brand-navy"
                         >
-                          <ArrowUpRight size={14} weight="bold" />
-                        </a>
+                          <ArrowRight size={14} weight="bold" />
+                        </button>
                       </div>
                     </div>
                   ))}

@@ -93,7 +93,7 @@ export function CareerAtlas({
               <span className="font-semibold text-brand-navy">
                 {listings.length} live market listings
               </span>{" "}
-              collected from Wellfound.
+              across the Praxis market dataset.
             </p>
           </div>
 
@@ -349,8 +349,7 @@ export function CareerAtlas({
         <strong className="font-semibold text-brand-navy">
           Data transparency:
         </strong>{" "}
-        Compensation bars reflect employer-disclosed annual pay from public
-        Wellfound listings collected Nov 15 – Dec 11, 2026. India and Global
+        Compensation bars reflect employer-disclosed annual pay from curated market listings collected Nov 15 – Dec 11, 2026. India and Global
         markets remain separate, while all salary amounts are shown in USD.
         Non-USD amounts use approximate fixed exchange rates. Roles marked with{" "}
         <Info size={13} weight="duotone" className="inline text-brand-clay" />{" "}

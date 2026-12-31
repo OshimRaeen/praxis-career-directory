@@ -13,7 +13,6 @@ export type DataQualityFlag =
   | "verify_pay_period"
   | "assumed_usd"
   | "intern_pay_check"
-  | "external_source"
   | "commission_based";
 
 export interface MarketCompensationStats {
@@ -81,7 +80,6 @@ export interface JobListing {
     maxPercent: number | null;
     notes: string | null;
   };
-  sourceUrl: string;
   dateCollected: string;
   dataQualityFlags: DataQualityFlag[];
   notes: string | null;

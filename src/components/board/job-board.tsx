@@ -27,6 +27,7 @@ import {
 } from "@/lib/filters";
 import { formatEquityRange, formatSalaryRange } from "@/lib/format";
 import { MonetizationRail } from "./monetization-rail";
+import { ListingDrawer } from "./listing-drawer";
 
 interface JobBoardProps {
   listings: JobListing[];
@@ -42,7 +43,6 @@ const FLAG_LABELS: Record<DataQualityFlag, string> = {
   verify_pay_period: "Verify pay period",
   assumed_usd: "Assumed USD ($)",
   intern_pay_check: "Verify intern pay",
-  external_source: "External source",
   commission_based: "Commission-based",
 };
 
@@ -60,6 +60,17 @@ export function JobBoard({
   const [verifiedPayOnly, setVerifiedPayOnly] = useState(false);
   const [sortBy, setSortBy] = useState<BoardSortOption>("default");
   const [page, setPage] = useState(1);
+  const [selectedListing, setSelectedListing] = useState<JobListing | null>(
+    null
+  );
+
+  const selectedRoleProfile = useMemo(
+    () =>
+      selectedListing
+        ? (roles.find((r) => r.slug === selectedListing.roleSlug) ?? null)
+        : null,
+    [roles, selectedListing]
+  );
 
   const filtered = useMemo(
     () =>
@@ -124,8 +135,8 @@ export function JobBoard({
           </h1>
           <p className="mt-1.5 text-base text-ink-muted">
             Inspect individual startup roles, salary in USD (approximate
-            conversions where needed), equity stakes, and direct application
-            links.
+            conversions where needed), equity stakes, required skills, and full
+            role breakdowns.
           </p>
         </div>
 
@@ -361,7 +372,8 @@ export function JobBoard({
                 return (
                   <article
                     key={item.id}
-                    className="group p-5 transition-colors hover:bg-surface-tint/60"
+                    onClick={() => setSelectedListing(item)}
+                    className="group cursor-pointer p-5 transition-colors hover:bg-surface-tint/60"
                   >
                     <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-start">
                       {/* Left: Title & Metadata */}
@@ -381,7 +393,7 @@ export function JobBoard({
                           )}
                         </div>
 
-                        <h2 className="mt-1 text-base font-bold text-brand-navy">
+                        <h2 className="mt-1 text-base font-bold text-brand-navy transition-colors group-hover:text-brand-orange">
                           {item.title}
                         </h2>
 
@@ -433,7 +445,7 @@ export function JobBoard({
                         )}
                       </div>
 
-                      {/* Right: Compensation + Apply Link */}
+                      {/* Right: Compensation + On-Site Details Button */}
                       <div className="flex shrink-0 flex-row items-center justify-between gap-3 border-t border-line-hairline pt-3 sm:flex-col sm:items-end sm:border-t-0 sm:pt-0">
                         <div className="text-left sm:text-right">
                           {hasAnnual ? (
@@ -476,15 +488,17 @@ export function JobBoard({
                           )}
                         </div>
 
-                        <a
-                          href={item.sourceUrl}
-                          target="_blank"
-                          rel="noreferrer"
+                        <button
+                          type="button"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            setSelectedListing(item);
+                          }}
                           className="inline-flex items-center gap-1 rounded-md border border-line-hairline bg-surface-paper px-3 py-1.5 text-sm font-semibold text-brand-navy transition-colors hover:border-brand-orange hover:bg-brand-orange hover:text-white"
                         >
-                          <span>View Listing</span>
-                          <ArrowUpRight size={13} weight="bold" />
-                        </a>
+                          <span>View Details</span>
+                          <ArrowRight size={13} weight="bold" />
+                        </button>
                       </div>
                     </div>
                   </article>
@@ -533,6 +547,14 @@ export function JobBoard({
           </div>
         </div>
       </div>
+
+      {/* On-Site Listing Detail Drawer */}
+      <ListingDrawer
+        listing={selectedListing}
+        roleProfile={selectedRoleProfile}
+        onClose={() => setSelectedListing(null)}
+        onStartRoadmap={onStartRoadmap}
+      />
     </div>
   );
 }
